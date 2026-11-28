@@ -1,0 +1,152 @@
+{
+  "id": "LDR-001",
+  "slug": "psychological-safety",
+  "day": 1,
+  "discipline": "leadership",
+  "group": 1,
+  "format": "rich",
+  "title": "Psychological Safety",
+  "level": "foundation",
+  "tags": [
+    "teams",
+    "culture",
+    "performance"
+  ],
+  "read_mins": 4,
+  "word_count": 804,
+  "definition": "Psychological safety means people on your team feel safe to speak up. They can ask a question, admit a mistake or disagree without being embarrassed or punished for it.",
+  "thirty_sec": "Think about the last meeting where you spotted a problem and said nothing. Maybe you were not sure. Maybe the person you would have to contradict was your boss. Maybe you saw what happened to the last person who spoke up. Whatever the reason, what you knew never reached the decision. Now imagine everyone in that room doing the same thing, every week. The team ends up making worse decisions than its people are capable of. Psychological safety is simply what it takes for people to say the thing out loud.",
+  "diagram": "quadrant",
+  "diagram_caption": "Psychological safety and accountability are independent axes, not a trade-off.",
+  "real_example": "Research in hospital settings produced a counter-intuitive finding that became foundational: the better-performing nursing units appeared to report MORE errors, not fewer. On closer examination they were not making more mistakes. They were reporting the ones they made, because it was safe to do so, which meant those mistakes could be examined and prevented. The weaker units were making errors silently. Measured by the reports alone, the safest teams looked like the worst.",
+  "history": "The concept was developed in organisational behaviour research during the 1960s and given its modern form and name by Amy Edmondson of Harvard Business School in the 1990s, through studies of hospital teams. It reached a much wider audience when Google's internal research into team effectiveness, known as Project Aristotle, concluded that psychological safety was the strongest differentiator between its high- and low-performing teams, ahead of individual talent, seniority or team composition.",
+  "why_matters": [
+    "Information reaches decisions. The person closest to a problem is usually junior to the person deciding about it.",
+    "Errors surface early, when they are cheap to fix, rather than late, when they are not.",
+    "It is a precondition for learning. A team that cannot discuss failure cannot learn from it.",
+    "Innovation requires proposing ideas that might be wrong. Nobody does that in an unsafe room."
+  ],
+  "signs": [
+    "Meetings where only the most senior person speaks substantively.",
+    "Agreement in the room, disagreement in the corridor afterwards.",
+    "Bad news that travels upward slowly, or arrives already softened.",
+    "Questions prefaced with elaborate apology: 'this is probably a stupid question, but'.",
+    "Mistakes that are discovered rather than reported."
+  ],
+  "personal": "You join a new team. In your first week you notice that a process seems to duplicate work done elsewhere. You say nothing, because you are new and assume there is a reason. Six months later you discover there was no reason; everyone had assumed the same thing. Your silence was rational, you had no evidence it was safe to speak, and it was also costly. This is the ordinary, undramatic way psychological safety is lost: not through cruelty, but through the absence of any signal that speaking is welcome.",
+  "workplace": "A project is running late. The team knows it. Each weekly report says amber. The steering committee is told recovery is possible. Nobody states plainly that the date cannot be met, because the last person who delivered unwelcome news was asked, pointedly, whether they were committed to the project. The date is missed anyway, three months later, with far more sunk cost and no time left to respond. Nothing in this sequence required a villain.",
+  "risks": [
+    "Catastrophic failures that were foreseen by someone who did not speak.",
+    "Slow erosion of quality as small problems go unreported.",
+    "Loss of exactly the people you most want to keep, those with options and judgement.",
+    "Decisions made on filtered information, which look rational and are not."
+  ],
+  "actions": [
+    "Respond to the first piece of bad news well. The team is watching how you react, and will calibrate accordingly.",
+    "Ask questions you do not know the answer to, in public. It signals that not knowing is permitted.",
+    "Speak last in meetings you chair. Your opinion, stated first, ends the discussion.",
+    "Name your own mistakes specifically, not as a rhetorical flourish.",
+    "Distinguish blameworthy acts from honest error, explicitly and in advance, so people know which they are facing."
+  ],
+  "if_affected": [
+    "If you lead the team: assume the silence is about you until you have evidence otherwise. This is uncomfortable and usually correct.",
+    "Ask a trusted person what they would tell you if there were no consequences. Then do nothing with it except listen.",
+    "Start small. Safety is rebuilt through repeated low-stakes evidence, not through a declaration at an offsite.",
+    "If you are in the team rather than leading it: find one ally. Speaking up is substantially easier in pairs."
+  ],
+  "misconception": "Psychological safety is not niceness, comfort, or the absence of disagreement. It is not lowering standards. Edmondson's own framing is that safety and accountability are separate axes: high safety with low accountability produces a pleasant, complacent team; high accountability with low safety produces anxiety; both together produce learning. The goal is candour under high standards, not an easier time.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Second-Order Thinking",
+      "Why the consequences of a culture of silence appear long after the silence."
+    ],
+    [
+      "The Pre-Mortem",
+      "A structured way to make dissent safe by assigning it as a task."
+    ],
+    [
+      "Goodhart's Law",
+      "What happens when you measure reported errors and punish the number."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "A team reports more errors than a comparable team. What is the most likely explanation?",
+      "a": [
+        "It is less competent",
+        "It is better supervised",
+        "It is safer to report there",
+        "It has more junior staff"
+      ],
+      "correct": 2,
+      "why": "This is the original hospital finding. Higher reporting frequently indicates safety, not incompetence."
+    },
+    {
+      "q": "What is the fastest way for a leader to destroy psychological safety?",
+      "a": [
+        "Setting high standards",
+        "Responding badly to the first piece of bad news",
+        "Disagreeing in a meeting",
+        "Giving critical feedback"
+      ],
+      "correct": 1,
+      "why": "The team calibrates on how you react when it costs you something. One poor reaction outweighs many statements of intent."
+    },
+    {
+      "q": "Psychological safety requires lowering accountability.",
+      "a": [
+        "True",
+        "False"
+      ],
+      "correct": 1,
+      "why": "They are independent. The productive combination is high safety and high accountability."
+    }
+  ],
+  "sources": [
+    [
+      "Amy C. Edmondson, Harvard Business School, research on team learning and psychological safety",
+      "hbs.edu",
+      "Research institution, primary author of the concept"
+    ],
+    [
+      "Google re:Work, Project Aristotle findings on team effectiveness",
+      "rework.withgoogle.com",
+      "Credible company research"
+    ],
+    [
+      "Safe Work Australia, psychosocial hazards in the workplace",
+      "safeworkaustralia.gov.au",
+      "Government, regulatory context in Australia"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "fd350fc30dcaeb2c",
+  "reader_title": "How to build a team where people actually speak up",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

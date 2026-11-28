@@ -1,0 +1,149 @@
+{
+  "id": "CON-002",
+  "slug": "scoping-the-most-commercially-important-conversation",
+  "day": 2,
+  "discipline": "consulting",
+  "group": 2,
+  "format": "rich",
+  "title": "Scoping: The Most Commercially Important Conversation",
+  "level": "foundation",
+  "tags": [
+    "commercial",
+    "scope",
+    "engagement"
+  ],
+  "read_mins": 4,
+  "word_count": 723,
+  "definition": "Scoping is agreeing what work you will do, what you will not do, what you need from the client, and what happens when any of that changes. You either settle it before you start, or you settle it later and pay for it yourself.",
+  "thirty_sec": "Almost every job that loses money was losing money from the day the scope was agreed. The work was not harder than expected. The boundary was never drawn. Nobody wrote down what was left out, what the client had to provide, or what would happen if an assumption turned out to be wrong. Then the job grew by small steps, each one too minor to argue about, until the profit was gone. The conversation that decides whether you make money is not the one about price. It is the one about limits.",
+  "diagram": "creep",
+  "diagram_caption": "Scope creep is rarely a single large change. It is many small ones that were each too minor to challenge.",
+  "real_example": "A fixed-price engagement to review a process. The scope says 'review current state and recommend improvements'. It does not say how many stakeholders, how many sites, which systems, or whether implementation planning is included. The client reasonably assumes a thorough job. The consultant reasonably assumed a focused one. Neither is dishonest. The gap between the two readings is absorbed entirely by the consultant, because they are the party who priced it.",
+  "history": "Formal scope management entered professional practice through engineering and construction contracting, where the cost of ambiguity is immediate and visible. Project management bodies of knowledge codified scope definition, work breakdown and change control as distinct disciplines. Professional services adopted the same structures more slowly, partly because knowledge work resists precise specification and partly because consultants are frequently rewarded for flexibility in the short term and penalised for it only later.",
+  "why_matters": [
+    "Scope determines profitability more than rate does. A good rate on unbounded work still loses money.",
+    "Clear exclusions protect the client as much as the provider, by making the commercial position visible.",
+    "Unmanaged expansion damages quality, because the same effort is spread across more work.",
+    "Disputes almost always trace back to an undocumented assumption, not to bad faith."
+  ],
+  "signs": [
+    "The proposal describes activities but not boundaries.",
+    "No exclusions are stated anywhere.",
+    "Client dependencies are assumed rather than listed.",
+    "Requests arrive framed as clarifications when they are additions.",
+    "The phrase 'while you're in there' appears."
+  ],
+  "personal": "You agree to help someone with a small piece of analysis. No boundary is discussed because it is small and the relationship is good. Three weeks later it has become an ongoing commitment with implied deadlines. There is no point at which anything unreasonable was requested, and no point at which you could gracefully stop, because no boundary was ever stated for the request to exceed.",
+  "workplace": "A six-week engagement includes 'stakeholder consultation'. The client's organisation turns out to have eleven relevant stakeholder groups across four states. The consultant absorbs the additional work to protect the relationship, then raises it at the end when recovery is impossible. The client is surprised and annoyed, because from their perspective the problem was never mentioned while something could have been done about it. Both parties leave the engagement worse disposed to each other than when it started.",
+  "risks": [
+    "Margin erosion to the point where successful delivery is still a financial loss.",
+    "Quality failure, as fixed effort is stretched across expanded work.",
+    "Relationship damage when the boundary is finally asserted under pressure.",
+    "Team burnout, absorbed quietly and often invisibly until someone resigns."
+  ],
+  "actions": [
+    "Write what is excluded, explicitly. Exclusions are more commercially protective than inclusions.",
+    "List client dependencies with dates: access, data, people, decisions.",
+    "State assumptions, and state what happens if each proves false.",
+    "Quantify anything countable: number of interviews, sites, systems, review rounds, workshops.",
+    "Agree the change mechanism before you need it, including who may authorise a variation."
+  ],
+  "if_affected": [
+    "If scope has already expanded: raise it now. The cost of raising it rises continuously.",
+    "Reconstruct the record. Emails and notes usually establish what was agreed, even without a formal document.",
+    "Separate what you will absorb as goodwill from what requires a variation, and say which is which.",
+    "Offer options rather than refusal: reduce elsewhere, extend time, or vary the fee."
+  ],
+  "misconception": "Tight scoping is often thought to signal inflexibility or distrust. In practice, clients with any procurement experience read a clear scope as professionalism, because it tells them exactly what they are buying. The genuinely difficult clients are not those who negotiate scope, they are those who prefer it left vague.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "The Problem Behind the Problem",
+      "Scoping the wrong problem precisely is worse than scoping the right one loosely."
+    ],
+    [
+      "Sunk Cost and the Courage to Stop",
+      "Why expanded engagements continue long past the point of viability."
+    ],
+    [
+      "Pricing Is a Strategic Decision",
+      "Price and scope are one decision, not two."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "Which has the greatest effect on engagement profitability?",
+      "a": [
+        "The daily rate",
+        "The boundary of the scope",
+        "The client's size",
+        "The payment terms"
+      ],
+      "correct": 1,
+      "why": "A strong rate applied to unbounded work still loses money. The boundary governs total effort."
+    },
+    {
+      "q": "What is the most protective element of a scope document?",
+      "a": [
+        "The activity list",
+        "The exclusions",
+        "The timeline",
+        "The team structure"
+      ],
+      "correct": 1,
+      "why": "Inclusions describe intent. Exclusions resolve the arguments that actually occur."
+    },
+    {
+      "q": "When should the first small scope expansion be raised?",
+      "a": [
+        "At the end of the engagement",
+        "Immediately",
+        "At the next steering meeting",
+        "Only if it recurs"
+      ],
+      "correct": 1,
+      "why": "The first one establishes the precedent. Accepting it silently authorises the rest."
+    }
+  ],
+  "sources": [
+    [
+      "Project Management Institute, scope management and change control",
+      "pmi.org",
+      "Industry body"
+    ],
+    [
+      "Australian Consumer Law, provisions on services and misleading conduct",
+      "accc.gov.au",
+      "Regulator"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "1234f1edd4a685f1",
+  "reader_title": "Why the scope conversation decides whether you make money",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

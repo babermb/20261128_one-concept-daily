@@ -1,0 +1,3470 @@
+[
+  {
+    "discipline": "cybersecurity",
+    "title": "Least Privilege",
+    "hook": "Most break-ins do not start with a genius hacker. They start with an account that could do far more than it ever needed to.",
+    "what": "Least privilege means giving every person and every system exactly the access they need to do their job, and nothing more. You grant it for a reason, and you take it back when the reason ends.",
+    "why": "When someone steals a login, the damage stops wherever that login stops. A marketing account that can only open marketing files is an annoyance. The same account with full admin rights is a very bad week.",
+    "how": [
+      "List the accounts in your team that hold administrative rights. Ask of each: is this needed daily?",
+      "Replace standing admin access with access granted on request, for a time window, with a reason recorded.",
+      "Separate the account a person uses for email and browsing from the account they use for administration.",
+      "Review access when someone changes role, not only when they leave."
+    ],
+    "mistake": "Giving someone broad access for an urgent job and never taking it back. Temporary access with no end date is permanent access with good intentions.",
+    "takeaway": "Access should be something you justify, not something people inherit.",
+    "level": "foundation",
+    "tags": [
+      "access control",
+      "identity",
+      "fundamentals"
+    ],
+    "id": "CYB-001",
+    "slug": "least-privilege",
+    "day": 1,
+    "publish_date": "2026-11-25",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "7113ca69fb85a79b",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why the account nobody checks is the one that gets you",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "Defence in Depth",
+    "hook": "No single lock holds forever. Build as though each one will fail, because one of them will.",
+    "what": "Defence in depth means stacking several independent protections, so that one failing does not let an attacker through. Some stop attacks, some spot them, some contain them, some help you recover.",
+    "why": "One protection is tempting because it is cheap and looks complete. A firewall. A password. Antivirus. Each is a single hinge. With layers, an attacker has to beat several different things, often needing different skills and more time. Time is what lets you notice.",
+    "how": [
+      "Map one critical asset and list every control that stands between an outsider and that asset.",
+      "For each control, ask what happens immediately after it fails. If the answer is 'full access', add a layer.",
+      "Ensure layers are genuinely independent. Three controls that all rely on the same directory service are one control.",
+      "Include a detection layer, not only prevention. Assume something will get through."
+    ],
+    "mistake": "Buying several products that all guard the same step and calling it depth. Depth is measured across the attacker's path, not across your invoice.",
+    "takeaway": "Assume every protection fails. Make sure no single failure is fatal.",
+    "level": "foundation",
+    "tags": [
+      "architecture",
+      "resilience",
+      "fundamentals"
+    ],
+    "id": "CYB-002",
+    "slug": "defence-in-depth",
+    "day": 2,
+    "publish_date": "2026-11-26",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "a0ac81f22d35af58",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "How to build security that survives its own mistakes",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "Phishing and the Pretext",
+    "hook": "The attachment is not the attack. The story that makes you open it is the attack.",
+    "what": "Phishing is a con delivered by message. The working part is the story: something believable that makes you feel urgent, or scared, or that you are being asked by someone with authority. That feeling is what stops you checking.",
+    "why": "Filters catch a lot, but a well written message reaches a real person every day. Training that focuses on spelling mistakes teaches people to spot bad phishing. Training that focuses on the story teaches them to spot good phishing.",
+    "how": [
+      "Learn the four common pretexts: urgency, authority, curiosity and fear of loss.",
+      "Treat unexpected urgency as the signal itself, independent of who the message appears to be from.",
+      "Verify consequential requests through a channel you chose, not a channel the message supplied.",
+      "Make reporting a suspicious message easy and blame-free. The reports are your early warning."
+    ],
+    "mistake": "Punishing staff who click. It does not stop people clicking. It stops people telling you, which is far worse.",
+    "takeaway": "Teach people to notice the feeling the message creates, not just the spelling.",
+    "level": "foundation",
+    "tags": [
+      "social engineering",
+      "awareness",
+      "human factors"
+    ],
+    "id": "CYB-003",
+    "slug": "phishing-and-the-pretext",
+    "day": 3,
+    "publish_date": "2026-11-27",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "1dc1923a10928348",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why smart people click on phishing emails",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "Multi-Factor Authentication, and Why Not All Factors Are Equal",
+    "hook": "Turning on multi-factor is the best hour most people never get round to. But which second factor you pick decides how much protection you actually bought.",
+    "what": "Multi-factor authentication means proving who you are in two different ways: something you know, something you have, or something you are.",
+    "why": "Passwords leak constantly. A second factor makes stolen passwords much less useful. But the factors are not equal. Codes sent by text can be intercepted or redirected if someone takes over your phone number. Approval prompts can be beaten by sending so many that you eventually tap yes just to stop them. Passkeys and physical security keys are tied to the real website, so a fake site cannot use them.",
+    "how": [
+      "Enable MFA on email first. Email is the recovery channel for everything else.",
+      "Prefer passkeys or hardware keys for administrative and financial accounts.",
+      "Enable number matching on push notifications to defeat fatigue attacks.",
+      "Audit which accounts have MFA switched off. Those are your real attack surface."
+    ],
+    "mistake": "Thinking multi-factor is on or off. Saying you have it can mean strong protection or very little, depending entirely on which factor you chose.",
+    "takeaway": "Any second factor beats none. A phishing resistant one beats the rest.",
+    "level": "foundation",
+    "tags": [
+      "identity",
+      "authentication",
+      "practical"
+    ],
+    "id": "CYB-004",
+    "slug": "multi-factor-authentication-and-why-not-all-factors-are-equal",
+    "day": 4,
+    "publish_date": "2026-11-28",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "6ebd2e17f9de4d9e",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Not all two-factor logins protect you equally",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "Patching and the Exploitation Window",
+    "hook": "The risky period is not before a fix exists. It is the gap between the fix being published and you installing it.",
+    "what": "Patching means installing the fixes software makers release for known weaknesses. The risky gap is the time between a fix becoming public and you applying it, when attackers know about the weakness and you still have it.",
+    "why": "When a company publishes a patch, it also publishes a description of what was broken. Attackers read release notes. Automatic scanning for newly announced weaknesses often starts within hours. Most successful break-ins use a weakness that already had a fix available.",
+    "how": [
+      "Maintain an inventory. You cannot patch what you do not know you run.",
+      "Separate routine patching from emergency patching, and define in advance what triggers the emergency path.",
+      "Prioritise by exposure and exploitability, not by severity score alone. An internet-facing system with a medium flaw may outrank an internal system with a critical one.",
+      "Measure your median time from disclosure to remediation. If you cannot state it, that is the finding."
+    ],
+    "mistake": "Putting patches off because the maintenance window is awkward. Attackers do not wait for your maintenance window.",
+    "takeaway": "The clock starts when the fix is published, and you are racing it.",
+    "level": "foundation",
+    "tags": [
+      "operations",
+      "vulnerability management",
+      "practical"
+    ],
+    "id": "CYB-005",
+    "slug": "patching-and-the-exploitation-window",
+    "day": 5,
+    "publish_date": "2026-11-29",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "0b9badbcfb879f67",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "The dangerous week starts when the fix comes out",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "The CIA Triad",
+    "hook": "Three words decide what secure means for any system you look after.",
+    "what": "Confidentiality, integrity and availability are the three things security protects. Confidentiality means only the right people can read it. Integrity means nobody has changed it without permission. Availability means it works when you need it.",
+    "why": "This helps because it forces you to choose. For a hospital monitor, availability matters most. For a payroll file, confidentiality. For a financial ledger or an electoral roll, integrity. Protecting one often costs you another, since heavy encryption and tight access can make things harder to reach. Knowing which matters most tells you which trade-off to accept.",
+    "how": [
+      "Take one system you are responsible for and rank the three properties in order of importance.",
+      "Ask who would be harmed, and how, if each property failed.",
+      "Check whether your current controls match that ranking. Often they do not.",
+      "Use the ranking to justify spending to people who do not speak security."
+    ],
+    "mistake": "Treating all three as equally important for every system. You end up with protection that is both heavy and badly aimed.",
+    "takeaway": "Security is not one goal. It is three, and the order changes with the system.",
+    "level": "foundation",
+    "tags": [
+      "fundamentals",
+      "risk",
+      "concepts"
+    ],
+    "id": "CYB-006",
+    "slug": "the-cia-triad",
+    "day": 6,
+    "publish_date": "2026-11-30",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "4844c0615d9f56b9",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Three words that tell you what secure actually means",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "cybersecurity",
+    "title": "Backups and the Restore You Have Never Tested",
+    "hook": "A backup you have never restored is not a backup. It is a hope with a monthly fee.",
+    "what": "Backups protect you from losing data to a broken drive, a mistake, or an attack. Two numbers matter: how much recent work you can afford to lose, and how long you can afford to be down.",
+    "why": "Modern ransomware hunts for connected backups and encrypts those first. A backup you can reach with the same login as your live system shares its fate. That is why one copy needs to sit somewhere that cannot be reached or deleted from the main system, and why you have to practise the restore. Plenty of organisations discover at the worst possible moment that their backups were incomplete, corrupted, or would take three weeks.",
+    "how": [
+      "Keep three copies, on two different media, with one kept off-site or offline.",
+      "Ensure at least one copy cannot be deleted or encrypted by production credentials.",
+      "Restore something real, at least quarterly, and time it.",
+      "Write down your actual RPO and RTO, as measured, not as hoped."
+    ],
+    "mistake": "Watching that the backup job says success, while never checking the data it produced is usable.",
+    "takeaway": "You do not have backups. You have restores, and only the ones you have tested.",
+    "level": "foundation",
+    "tags": [
+      "resilience",
+      "ransomware",
+      "operations"
+    ],
+    "id": "CYB-007",
+    "slug": "backups-and-the-restore-you-have-never-tested",
+    "day": 7,
+    "publish_date": "2026-12-01",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "ee20626b2f7fb339",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 1,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "A backup you have never restored is just a storage bill",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Tokens: How a Model Actually Reads",
+    "hook": "A language model does not see words. It sees tokens, and that one fact explains a lot of its odd behaviour.",
+    "what": "A token is a piece of text, often a whole common word, sometimes part of one, sometimes a few characters. Before the model does anything, your text is chopped into tokens and each becomes a number. The model then guesses the next token, over and over.",
+    "why": "This explains why models struggle to count letters, why some languages cost more to process than English, why unusual names come out mangled, and why price and memory limits are counted in tokens rather than words. It also explains why a short looking prompt can be expensive, since code and tables break into far more tokens than plain writing.",
+    "how": [
+      "As a rough rule for English, one token is about four characters, or roughly three quarters of a word.",
+      "When cost matters, measure tokens rather than estimating by page count.",
+      "If a model mishandles a specific term, try spacing or rephrasing it; the tokenisation may be the cause.",
+      "Remember that the context window counts your prompt, the retrieved material and the answer together."
+    ],
+    "mistake": "Assuming the model reads words and letters the way you do. It works on patterns between chunks of text.",
+    "takeaway": "Tokens are the unit of cost, the unit of memory, and the reason behind several famous failures.",
+    "level": "foundation",
+    "tags": [
+      "llm",
+      "fundamentals",
+      "concepts"
+    ],
+    "id": "AI-001",
+    "slug": "tokens-how-a-model-actually-reads",
+    "day": 1,
+    "publish_date": "2026-11-25",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "b1f7cdaf66c15202",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why AI cannot count the letters in a word",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Hallucination Is Not a Bug Bolted On",
+    "hook": "A language model is not looking up a fact and occasionally getting it wrong. It is writing text that sounds right, and facts are just one kind of sounding right.",
+    "what": "A hallucination is when a model produces confident, fluent text that is not based on anything and is not true. It happens because the model's whole job is to produce likely next words, not verified ones.",
+    "why": "Understanding this changes how you handle it. You cannot instruct it away completely, because it is not a fault sitting on top of an otherwise truthful system. You reduce it by changing the task: give the model the source material, limit what it can say, ask it to point at the text you supplied, and check the result yourself. Sounding confident proves nothing. The most certain sounding paragraph carries no more guarantee than the least.",
+    "how": [
+      "Supply the source documents rather than relying on model recall for facts.",
+      "Ask for citations to the supplied material and check that the cited passage exists.",
+      "Treat names, numbers, dates, legal provisions and citations as the highest-risk outputs.",
+      "Build verification into the workflow for anything consequential, rather than trusting spot checks."
+    ],
+    "mistake": "Reading confidence as accuracy. In generated text, the two have nothing to do with each other.",
+    "takeaway": "Give the model real sources, or accept that you are reading fluent guesswork.",
+    "level": "foundation",
+    "tags": [
+      "llm",
+      "risk",
+      "responsible ai"
+    ],
+    "id": "AI-002",
+    "slug": "hallucination-is-not-a-bug-bolted-on",
+    "day": 2,
+    "publish_date": "2026-11-26",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "26898b1fc443da85",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why AI makes things up and sounds certain doing it",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Retrieval-Augmented Generation",
+    "hook": "The cheapest way to make a model useful on your own information is not to retrain it. It is to hand it the right page first.",
+    "what": "Retrieval augmented generation, usually shortened to RAG, finds the relevant passages in your own documents and puts them in front of the model before it answers. The model then writes from what you gave it rather than from memory.",
+    "why": "This fixes three problems at once. The model does not know your private information, its training stopped at some point in the past, and it cannot normally cite anything. Retrieval gives it current, private, citable material. It also makes the whole thing checkable, because you can look at what was retrieved and judge whether the answer follows from it.",
+    "how": [
+      "Split documents into passages of meaningful size. Too small loses context; too large dilutes relevance.",
+      "Judge the retrieval step separately from the generation step. Most poor RAG answers are retrieval failures.",
+      "Keep the source reference with every passage so answers can cite.",
+      "Decide explicitly what the system should do when retrieval returns nothing relevant."
+    ],
+    "mistake": "Blaming the model for a wrong answer when the search step handed it the wrong pages. Check the retrieval first.",
+    "takeaway": "If the right passage never reached the model, no amount of clever prompting will save the answer.",
+    "level": "intermediate",
+    "tags": [
+      "llm",
+      "architecture",
+      "practical"
+    ],
+    "id": "AI-003",
+    "slug": "retrieval-augmented-generation",
+    "day": 3,
+    "publish_date": "2026-11-27",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "b0b748446d3ebc2f",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "The cheapest way to make AI useful on your own documents",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Training, Fine-Tuning and Prompting: Three Different Levers",
+    "hook": "There are three ways to change what a model does, and they differ in cost by about a thousand times. Most teams reach for the expensive one first.",
+    "what": "Pre-training builds the model's general ability from enormous amounts of text. Fine-tuning adjusts an existing model using a smaller, focused set of examples. Prompting changes only what you type, leaving the model untouched.",
+    "why": "They solve different problems. Prompting and retrieval change what the model knows right now and how it responds. Fine-tuning changes style, format and how reliably it does one particular job. Neither prompting nor fine-tuning is a good way to put facts into a model. Teams often try to fine-tune knowledge in when retrieval would have been faster, cheaper and checkable.",
+    "how": [
+      "Start with prompting. Exhaust it before spending.",
+      "Add retrieval when the problem is missing or changing information.",
+      "Consider fine-tuning when the problem is consistent format, tone or a narrow repeated task.",
+      "Quantify the gap you are trying to close before choosing a lever, so you can tell whether it worked."
+    ],
+    "mistake": "Fine-tuning to teach facts. Facts change. The model's weights do not, unless you train it again.",
+    "takeaway": "Match the tool to the gap: prompting for behaviour, retrieval for knowledge, fine-tuning for form.",
+    "level": "intermediate",
+    "tags": [
+      "llm",
+      "strategy",
+      "practical"
+    ],
+    "id": "AI-004",
+    "slug": "training-fine-tuning-and-prompting-three-different-levers",
+    "day": 4,
+    "publish_date": "2026-11-28",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "c67adf8bf530ec36",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Three ways to change what AI does, and when to use each",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Bias in, Bias Out",
+    "hook": "A model trained on the past will repeat the past, including the bits you would rather not repeat.",
+    "what": "Algorithmic bias means a system produces consistently unfair results for some groups of people. It gets in through the training data, through how the question was framed, through what the system was told to predict, and through how it ends up being used.",
+    "why": "Bias is rarely deliberate and almost never visible in the code. A hiring model trained on who was hired before learns who was hired before. A credit model using postcodes can carry decades of disadvantage without ever looking at race. Because it works through statistics, the harm spreads quietly and consistently, which is what makes it more dangerous than one person's prejudice.",
+    "how": [
+      "Ask what the training data represents, and whose behaviour it recorded.",
+      "Measure outcomes by group, not only overall accuracy. Aggregate accuracy hides distributional harm.",
+      "Interrogate proxy variables, which can encode protected attributes indirectly.",
+      "Keep a human decision point where the consequence to an individual is significant."
+    ],
+    "mistake": "Deleting race or gender from the data and declaring the system fair. Other fields stand in for them.",
+    "takeaway": "Fairness is about the results people get, measured group by group, not about what you intended.",
+    "level": "foundation",
+    "tags": [
+      "responsible ai",
+      "ethics",
+      "risk"
+    ],
+    "id": "AI-005",
+    "slug": "bias-in-bias-out",
+    "day": 5,
+    "publish_date": "2026-11-29",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "45c73b00e13a9147",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "AI learns from the past, including the parts we regret",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Agents: Models That Act",
+    "hook": "A chatbot answers. An agent does. That one difference changes the whole risk conversation.",
+    "what": "An AI agent joins a model to tools, memory and a loop, so it can plan, use other systems, look at what happened, and keep going until the job is done or it hits a limit.",
+    "why": "Ability and exposure rise together. The moment a model can send an email, write to a database or spend money, a wrong answer becomes a wrong action, and mistakes pile up across the steps. Agents also inherit a nasty problem: text they read can contain instructions, and they may follow them. The skill that matters here is limiting what the agent can do, not expanding it.",
+    "how": [
+      "Give the agent the narrowest set of tools that accomplishes the task.",
+      "Separate read actions from write actions, and require human approval for consequential writes.",
+      "Cap the loop. Set limits on steps, time and spend.",
+      "Log every tool call. Without a trace, you cannot diagnose or defend what it did."
+    ],
+    "mistake": "Giving an agent wide permissions while prototyping and carrying those same permissions into production.",
+    "takeaway": "The hard part of agents is not getting them to act. It is deciding what they may not do.",
+    "level": "intermediate",
+    "tags": [
+      "agents",
+      "architecture",
+      "risk"
+    ],
+    "id": "AI-006",
+    "slug": "agents-models-that-act",
+    "day": 6,
+    "publish_date": "2026-11-30",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "c171096659a95df8",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "When AI stops answering and starts doing things",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "ai",
+    "title": "Context Windows and the Lost Middle",
+    "hook": "A bigger context window means the model can read more. It does not mean it reads all of it with equal care.",
+    "what": "The context window is the most text a model can consider at once, counting your instructions, anything you pasted in, and the answer it writes.",
+    "why": "Researchers keep finding the same thing: models pay most attention to what is at the start and the end of a long block, and least to what sits in the middle. In practice, burying your most important instruction halfway through a very long prompt is a common reason it gets ignored. Long prompts also cost more and run slower, so filling the window just because you can is rarely the best move.",
+    "how": [
+      "Place the instruction and the most decisive material at the start or the end.",
+      "Prefer a few highly relevant passages over many loosely relevant ones.",
+      "Restate critical constraints near the end of a long prompt.",
+      "Treat a very long context as a sign that retrieval needs improving, not as a solution in itself."
+    ],
+    "mistake": "Assuming that because something fits in the window, it was read as carefully as everything else.",
+    "takeaway": "Where you put it matters. Room to read is not the same as attention.",
+    "level": "intermediate",
+    "tags": [
+      "llm",
+      "prompting",
+      "practical"
+    ],
+    "id": "AI-007",
+    "slug": "context-windows-and-the-lost-middle",
+    "day": 7,
+    "publish_date": "2026-12-01",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "905b94709254479e",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 2,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why AI ignores the middle of your long prompt",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Strategy Is Choosing What Not to Do",
+    "hook": "A plan that upsets nobody, leaves nothing out and keeps every department happy is not a strategy. It is a budget with adjectives.",
+    "what": "Strategy is a set of choices about where you will compete and how you will win. It is defined as much by what you deliberately refuse to do as by what you aim for. The test is whether it rules anything out.",
+    "why": "Organisations drift into adding things, because adding an idea makes allies and cutting one makes enemies. You end up with a long list of commitments and nothing concentrated enough to work. Real strategy accepts being worse at some things so you can be clearly better at the thing that matters.",
+    "how": [
+      "Write down what your strategy explicitly declines to pursue. If the list is empty, you do not yet have one.",
+      "For each major initiative, name what it is being funded instead of.",
+      "Test any strategy statement by asking whether a credible competitor could claim the opposite. If not, it is a platitude.",
+      "Check that resource allocation matches the stated priority. The budget is the real strategy."
+    ],
+    "mistake": "Mistaking ambition for strategy. Becoming the market leader is a goal. There is no choice in it.",
+    "takeaway": "If it rules nothing out, it is not a strategy.",
+    "level": "foundation",
+    "tags": [
+      "fundamentals",
+      "decision making",
+      "leadership"
+    ],
+    "id": "STR-001",
+    "slug": "strategy-is-choosing-what-not-to-do",
+    "day": 1,
+    "publish_date": "2026-11-25",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "1b355b46482d8d68",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "If your strategy upsets nobody, it is not a strategy",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Porter's Five Forces, Used Properly",
+    "hook": "The question is not whether your industry is attractive. It is who keeps the money when it is.",
+    "what": "Five Forces looks at an industry through five pressures: how much power your buyers have, how much your suppliers have, how easily new competitors can enter, whether something else could replace what you sell, and how hard existing rivals fight.",
+    "why": "What this really tells you is where the profit collects along a chain. An industry can grow fast while nearly all the margin flows to one powerful supplier, or to customers who can switch for free. Airlines show it exactly: huge revenue, weak position against aircraft makers, fuel suppliers, airports and price comparing passengers. Growing and making money are two different questions.",
+    "how": [
+      "Analyse at the level where competition actually happens, not at the level of a broad sector.",
+      "For each force, identify the specific mechanism, not a score out of five.",
+      "Ask which force most constrains your margin, then ask what would change it.",
+      "Revisit when technology or regulation alters switching costs or entry barriers."
+    ],
+    "mistake": "Drawing a five box diagram that describes the industry and changes no decision. The output should be an action, not a picture.",
+    "takeaway": "Structure decides who keeps the money. Find the pressure that caps your margin.",
+    "level": "intermediate",
+    "tags": [
+      "frameworks",
+      "competition",
+      "analysis"
+    ],
+    "id": "STR-002",
+    "slug": "porter-s-five-forces-used-properly",
+    "day": 2,
+    "publish_date": "2026-11-26",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "31f280cac3e6ae9e",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why some industries grow fast and still make no money",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Jobs to Be Done",
+    "hook": "People do not buy a product. They hire it to get something done.",
+    "what": "Jobs to Be Done looks at demand through what the customer is trying to achieve in their situation, including how they want to feel and how they want to be seen, rather than through who they are.",
+    "why": "Knowing someone's age and income tells you who they are. It rarely tells you why they bought today instead of last year. The job tells you what triggered it. It also shows you who you are really competing with: the real rival to a language app might be a podcast, a class, or doing nothing at all. Most products lose to doing nothing, and doing nothing never appears on a competitor chart.",
+    "how": [
+      "Interview recent buyers about the moment they decided, not about product features.",
+      "Capture what they used before and what they considered instead, including no action.",
+      "Write the job as a situation and a desired progress, not as a persona.",
+      "Identify the forces of habit and anxiety that resist the switch, and address them directly."
+    ],
+    "mistake": "Writing the job as a feature in disguise. Wants a faster dashboard is a feature request. Needs to justify last quarter's spend before Thursday is a job.",
+    "takeaway": "Understand what people are trying to get done, and your list of competitors changes shape.",
+    "level": "foundation",
+    "tags": [
+      "customer",
+      "frameworks",
+      "product"
+    ],
+    "id": "STR-003",
+    "slug": "jobs-to-be-done",
+    "day": 3,
+    "publish_date": "2026-11-27",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "2da4fc18178d6142",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Nobody buys your product, they hire it for a job",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Sunk Cost and the Courage to Stop",
+    "hook": "The money is already spent. The only question left is what the next pound buys you.",
+    "what": "A sunk cost is money or time already spent that you cannot get back. The sunk cost trap is carrying on with something because of what you have already put in, rather than because of what you still stand to gain.",
+    "why": "This hits hardest exactly where it costs most: big projects, long careers, public promises. It gets worse when stopping would look like admitting a mistake. So organisations keep funding things whose remaining value no longer covers their remaining cost, while genuinely promising work goes unfunded. The discipline is to judge every decision from today forward.",
+    "how": [
+      "Ask the clean question: if we were starting now, knowing what we know, would we fund this?",
+      "Set stop criteria in advance, before emotional and reputational investment accumulates.",
+      "Separate the person who proposed an initiative from the person who reviews its continuation.",
+      "Treat a well-reasoned stop as a success. If stopping is punished, nothing is ever stopped."
+    ],
+    "mistake": "Calling an escalating commitment perseverance. Sticking with a reachable goal is a virtue. Sticking with an unreachable one is just expensive.",
+    "takeaway": "Decide forward. The past is information, not an obligation.",
+    "level": "foundation",
+    "tags": [
+      "decision making",
+      "behavioural",
+      "fundamentals"
+    ],
+    "id": "STR-004",
+    "slug": "sunk-cost-and-the-courage-to-stop",
+    "day": 4,
+    "publish_date": "2026-11-28",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "93ee713c2b466080",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "The money is gone either way, so stop counting it",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "TAM, SAM and SOM Without the Fiction",
+    "hook": "A big market is not an opportunity. It is a number that makes a slide feel better.",
+    "what": "Total addressable market is everything, if you somehow won the lot. Serviceable addressable market is the part your product and your location can actually reach. Serviceable obtainable market is what you could realistically win, given competitors, capacity and how you sell.",
+    "why": "These numbers exist to narrow things down, and they usually get quoted to impress instead. Saying the market is worth billions and we only need one per cent explains nothing about how you get that one per cent. Building up from the number of customers you can actually reach, times a realistic conversion rate, times your price, is harder work and far more useful, because it shows the assumptions you can go and test.",
+    "how": [
+      "Build bottom-up: reachable customers x conversion rate x price x frequency.",
+      "State every assumption with its source, and mark which are estimates.",
+      "Apply sensitivity analysis to the two assumptions that move the result most.",
+      "Judge SOM against your actual channel capacity, not your ambition."
+    ],
+    "mistake": "The one per cent argument. No serious investor accepts it, and no honest operator believes it.",
+    "takeaway": "A market size is only as good as the assumptions you can defend inside it.",
+    "level": "intermediate",
+    "tags": [
+      "frameworks",
+      "market",
+      "analysis"
+    ],
+    "id": "STR-005",
+    "slug": "tam-sam-and-som-without-the-fiction",
+    "day": 5,
+    "publish_date": "2026-11-29",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "2d20b6dc5a6dfa8b",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Why a big market is not the same as an opportunity",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Competitive Advantage Must Be Hard to Copy",
+    "hook": "If a well funded competitor could copy it next quarter, it is a feature, not an advantage.",
+    "what": "A real competitive advantage is something that earns you better returns and that rivals cannot easily copy, replace or buy. The durable sources are things like network effects, high switching costs, scale, protected intellectual property, regulatory position and genuine brand preference.",
+    "why": "Most claimed advantages do not last. Better service, better design, better technology and a talented team are real strengths, but they can be copied, bought, or hired away. The question is not what you are good at. It is what actually stops someone else doing the same thing. An advantage that only exists while you keep pushing disappears the moment your attention moves.",
+    "how": [
+      "For each claimed advantage, ask what specifically prevents imitation, and how long it would take.",
+      "Distinguish advantages that strengthen with use, such as network effects, from those that decay.",
+      "Watch for erosion. Switching costs fall as integration standards mature.",
+      "Invest deliberately in the few advantages that compound rather than many that do not."
+    ],
+    "mistake": "Listing your strengths and calling them advantages. A strength becomes an advantage only when copying it is expensive.",
+    "takeaway": "Do not ask what you do well. Ask what stops others doing it too.",
+    "level": "intermediate",
+    "tags": [
+      "competition",
+      "fundamentals",
+      "analysis"
+    ],
+    "id": "STR-006",
+    "slug": "competitive-advantage-must-be-hard-to-copy",
+    "day": 6,
+    "publish_date": "2026-11-30",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "1d81c8b90990831a",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "If a rival could copy it next quarter, it is not an advantage",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "discipline": "strategy",
+    "title": "Second-Order Thinking",
+    "hook": "Everyone can see what happens next. The advantage is in seeing what happens after that.",
+    "what": "Second order thinking means following the consequences of the consequences. Not just what your decision does straight away, but how other people react, and what things look like once those reactions settle.",
+    "why": "First order thinking is quick and everybody does it, so it rarely gives you an edge. The predictable disasters almost always happen at the second step: a discount that teaches customers to wait for discounts, a target that becomes the point and stops measuring anything useful, a cost cut that removes the capability you needed for the recovery. Competitors respond, incentives shift, and the system rearranges itself around whatever you did.",
+    "how": [
+      "For any significant decision, ask 'and then what?' three times.",
+      "Name who is affected and how each party will rationally respond.",
+      "Check whether the measure you are optimising will survive being optimised.",
+      "Run a pre-mortem: assume it failed in two years, and write the explanation."
+    ],
+    "mistake": "Stopping once you find the effect you were hoping for, because that is the one you were looking for.",
+    "takeaway": "Keep asking what happens next until the answers stop surprising you.",
+    "level": "intermediate",
+    "tags": [
+      "decision making",
+      "systems thinking",
+      "analysis"
+    ],
+    "id": "STR-007",
+    "slug": "second-order-thinking",
+    "day": 7,
+    "publish_date": "2026-12-01",
+    "read_mins": 3,
+    "status": "published",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01, Claude)",
+    "drafted_at": "2026-11-25",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-26",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-26",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-26",
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.1",
+    "content_hash": "8565061dc64623cf",
+    "g3_verdict": "A",
+    "display_author": null,
+    "format": "v1",
+    "group": 3,
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "reader_title": "Everyone sees the first effect, almost nobody sees the second",
+    "revision_note": "Rewritten 28 Nov 2026 to the plain English standard set by Baber (D-030). Meaning unchanged. Previous wording superseded, not deleted."
+  },
+  {
+    "id": "LDR-001",
+    "slug": "psychological-safety",
+    "day": 1,
+    "discipline": "leadership",
+    "group": 1,
+    "format": "rich",
+    "title": "Psychological Safety",
+    "level": "foundation",
+    "tags": [
+      "teams",
+      "culture",
+      "performance"
+    ],
+    "read_mins": 4,
+    "word_count": 804,
+    "definition": "Psychological safety means people on your team feel safe to speak up. They can ask a question, admit a mistake or disagree without being embarrassed or punished for it.",
+    "thirty_sec": "Think about the last meeting where you spotted a problem and said nothing. Maybe you were not sure. Maybe the person you would have to contradict was your boss. Maybe you saw what happened to the last person who spoke up. Whatever the reason, what you knew never reached the decision. Now imagine everyone in that room doing the same thing, every week. The team ends up making worse decisions than its people are capable of. Psychological safety is simply what it takes for people to say the thing out loud.",
+    "diagram": "quadrant",
+    "diagram_caption": "Psychological safety and accountability are independent axes, not a trade-off.",
+    "real_example": "Research in hospital settings produced a counter-intuitive finding that became foundational: the better-performing nursing units appeared to report MORE errors, not fewer. On closer examination they were not making more mistakes. They were reporting the ones they made, because it was safe to do so, which meant those mistakes could be examined and prevented. The weaker units were making errors silently. Measured by the reports alone, the safest teams looked like the worst.",
+    "history": "The concept was developed in organisational behaviour research during the 1960s and given its modern form and name by Amy Edmondson of Harvard Business School in the 1990s, through studies of hospital teams. It reached a much wider audience when Google's internal research into team effectiveness, known as Project Aristotle, concluded that psychological safety was the strongest differentiator between its high- and low-performing teams, ahead of individual talent, seniority or team composition.",
+    "why_matters": [
+      "Information reaches decisions. The person closest to a problem is usually junior to the person deciding about it.",
+      "Errors surface early, when they are cheap to fix, rather than late, when they are not.",
+      "It is a precondition for learning. A team that cannot discuss failure cannot learn from it.",
+      "Innovation requires proposing ideas that might be wrong. Nobody does that in an unsafe room."
+    ],
+    "signs": [
+      "Meetings where only the most senior person speaks substantively.",
+      "Agreement in the room, disagreement in the corridor afterwards.",
+      "Bad news that travels upward slowly, or arrives already softened.",
+      "Questions prefaced with elaborate apology: 'this is probably a stupid question, but'.",
+      "Mistakes that are discovered rather than reported."
+    ],
+    "personal": "You join a new team. In your first week you notice that a process seems to duplicate work done elsewhere. You say nothing, because you are new and assume there is a reason. Six months later you discover there was no reason; everyone had assumed the same thing. Your silence was rational, you had no evidence it was safe to speak, and it was also costly. This is the ordinary, undramatic way psychological safety is lost: not through cruelty, but through the absence of any signal that speaking is welcome.",
+    "workplace": "A project is running late. The team knows it. Each weekly report says amber. The steering committee is told recovery is possible. Nobody states plainly that the date cannot be met, because the last person who delivered unwelcome news was asked, pointedly, whether they were committed to the project. The date is missed anyway, three months later, with far more sunk cost and no time left to respond. Nothing in this sequence required a villain.",
+    "risks": [
+      "Catastrophic failures that were foreseen by someone who did not speak.",
+      "Slow erosion of quality as small problems go unreported.",
+      "Loss of exactly the people you most want to keep, those with options and judgement.",
+      "Decisions made on filtered information, which look rational and are not."
+    ],
+    "actions": [
+      "Respond to the first piece of bad news well. The team is watching how you react, and will calibrate accordingly.",
+      "Ask questions you do not know the answer to, in public. It signals that not knowing is permitted.",
+      "Speak last in meetings you chair. Your opinion, stated first, ends the discussion.",
+      "Name your own mistakes specifically, not as a rhetorical flourish.",
+      "Distinguish blameworthy acts from honest error, explicitly and in advance, so people know which they are facing."
+    ],
+    "if_affected": [
+      "If you lead the team: assume the silence is about you until you have evidence otherwise. This is uncomfortable and usually correct.",
+      "Ask a trusted person what they would tell you if there were no consequences. Then do nothing with it except listen.",
+      "Start small. Safety is rebuilt through repeated low-stakes evidence, not through a declaration at an offsite.",
+      "If you are in the team rather than leading it: find one ally. Speaking up is substantially easier in pairs."
+    ],
+    "misconception": "Psychological safety is not niceness, comfort, or the absence of disagreement. It is not lowering standards. Edmondson's own framing is that safety and accountability are separate axes: high safety with low accountability produces a pleasant, complacent team; high accountability with low safety produces anxiety; both together produce learning. The goal is candour under high standards, not an easier time.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Second-Order Thinking",
+        "Why the consequences of a culture of silence appear long after the silence."
+      ],
+      [
+        "The Pre-Mortem",
+        "A structured way to make dissent safe by assigning it as a task."
+      ],
+      [
+        "Goodhart's Law",
+        "What happens when you measure reported errors and punish the number."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "A team reports more errors than a comparable team. What is the most likely explanation?",
+        "a": [
+          "It is less competent",
+          "It is better supervised",
+          "It is safer to report there",
+          "It has more junior staff"
+        ],
+        "correct": 2,
+        "why": "This is the original hospital finding. Higher reporting frequently indicates safety, not incompetence."
+      },
+      {
+        "q": "What is the fastest way for a leader to destroy psychological safety?",
+        "a": [
+          "Setting high standards",
+          "Responding badly to the first piece of bad news",
+          "Disagreeing in a meeting",
+          "Giving critical feedback"
+        ],
+        "correct": 1,
+        "why": "The team calibrates on how you react when it costs you something. One poor reaction outweighs many statements of intent."
+      },
+      {
+        "q": "Psychological safety requires lowering accountability.",
+        "a": [
+          "True",
+          "False"
+        ],
+        "correct": 1,
+        "why": "They are independent. The productive combination is high safety and high accountability."
+      }
+    ],
+    "sources": [
+      [
+        "Amy C. Edmondson, Harvard Business School, research on team learning and psychological safety",
+        "hbs.edu",
+        "Research institution, primary author of the concept"
+      ],
+      [
+        "Google re:Work, Project Aristotle findings on team effectiveness",
+        "rework.withgoogle.com",
+        "Credible company research"
+      ],
+      [
+        "Safe Work Australia, psychosocial hazards in the workplace",
+        "safeworkaustralia.gov.au",
+        "Government, regulatory context in Australia"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "fd350fc30dcaeb2c",
+    "reader_title": "How to build a team where people actually speak up",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "CON-001",
+    "slug": "the-problem-behind-the-problem",
+    "day": 1,
+    "discipline": "consulting",
+    "group": 2,
+    "format": "rich",
+    "title": "The Problem Behind the Problem",
+    "level": "foundation",
+    "tags": [
+      "problem solving",
+      "diagnosis",
+      "client work"
+    ],
+    "read_mins": 4,
+    "word_count": 810,
+    "definition": "The problem behind the problem is the real cause sitting underneath whatever the client has asked you to fix. If you miss it, you can deliver the work, get paid for it, and change nothing.",
+    "thirty_sec": "A client tells you what they want. Almost always, what they want is a solution they have already picked, for a problem they have already diagnosed. Both can be wrong, and they are often wrong in ways the client cannot see, because they are standing inside the thing causing the problem. Your value is not doing their chosen task faster or cheaper than they could. It is working out whether that task actually fixes what is broken, before anyone spends money finding out it does not.",
+    "diagram": "iceberg",
+    "diagram_caption": "The stated request sits above the real problem. Diagnosis moves downward before any solution moves back up.",
+    "real_example": "A classic illustration, widely used in service design teaching: tenants in an office building complain that the lifts are too slow. The stated problem is lift speed. The obvious solutions, faster motors, more lifts, are expensive and disruptive. The underlying problem turns out not to be duration but the experience of waiting. Installing mirrors in the lobbies reduces complaints substantially, because people occupied by their own reflection stop perceiving the wait as long. The lifts are exactly as slow as before. Whether every retelling of this story is accurate matters less than the discipline it teaches: the stated problem named a solution, and the real problem was somewhere else.",
+    "history": "The distinction between presenting problem and root cause runs through medicine, engineering and psychotherapy long before it entered management consulting. Its formalisation in business owes much to the quality movement of mid-twentieth century Japan, where Taiichi Ohno's 'five whys' gave Toyota a repeatable method for moving from symptom to cause. Management consulting added hypothesis-driven structuring, most visibly in the issue tree and MECE conventions associated with McKinsey, which gave the same instinct a documentable shape that could be taught and reviewed.",
+    "why_matters": [
+      "Work that solves the wrong problem is a total loss, regardless of how well it is executed.",
+      "Clients judge outcomes, not deliverables. A perfect report on the wrong question damages the relationship.",
+      "The real problem is often cheaper to fix than the stated one, which turns diagnosis into commercial value.",
+      "Repeat engagements come from being right, not from being compliant."
+    ],
+    "signs": [
+      "The client states the solution before describing the problem.",
+      "The same problem has been 'solved' before, more than once.",
+      "Different stakeholders describe the problem in incompatible ways.",
+      "The stated problem would not actually produce the symptoms being reported.",
+      "Strong resistance to any discussion of causes, paired with urgency about the fix."
+    ],
+    "personal": "You are asked to build a reporting dashboard because 'nobody can see the numbers'. You build an excellent dashboard. Six months later nobody uses it. The real problem was never visibility, the numbers were already available in three places. The problem was that no one trusted the underlying data, and a dashboard renders untrusted data more attractively without making it more trustworthy. The brief was answerable; the question was wrong.",
+    "workplace": "A leadership team asks for a restructure because 'the teams are not collaborating'. Restructures are visible, decisive and satisfying. Several rounds of diagnosis reveal that the teams collaborate well whenever they are measured on a shared outcome, and poorly whenever they are measured individually. The problem is the incentive design, not the reporting lines. The restructure would have moved the boxes and preserved the cause, and because restructures are disruptive, it would also have destroyed the relationships that were working.",
+    "risks": [
+      "Delivering a solution that is implemented, measured and found to change nothing.",
+      "Being blamed for a failure that originated in a diagnosis you accepted without testing.",
+      "Expensive, disruptive change that leaves the underlying cause intact and harder to reach.",
+      "Loss of credibility that is difficult to recover, because the client remembers the outcome."
+    ],
+    "actions": [
+      "Ask what the client expects to be different, specifically, once the work is done.",
+      "Ask why that matters, and keep asking until the answers stop changing.",
+      "Ask what has already been tried, and what happened. Previous failures locate the real cause.",
+      "Interview people at different levels separately. Divergence between accounts is diagnostic, not noise.",
+      "Test the stated cause against the evidence: would this cause actually produce these symptoms?"
+    ],
+    "if_affected": [
+      "If you have already started on the wrong problem: say so early. The cost of raising it rises every week.",
+      "Reframe rather than abandon. Much diagnostic work remains valuable once redirected.",
+      "Separate what you can evidence from what you suspect, and present them differently.",
+      "If the client insists on the stated problem, record your position in writing and proceed knowingly."
+    ],
+    "misconception": "Finding the problem behind the problem is not a licence to override the client. They frequently know things you do not, including constraints they cannot discuss. The discipline is to hold the stated problem as a hypothesis rather than a fact, testing it quickly and explicitly, then proceeding with either a confirmed diagnosis or a better one.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Five Whys and Root-Cause Analysis",
+        "The most portable technique for moving from symptom to cause."
+      ],
+      [
+        "Jobs to Be Done",
+        "Understanding the progress a client is trying to make, not the feature they requested."
+      ],
+      [
+        "Sunk Cost and the Courage to Stop",
+        "Why wrongly-framed engagements continue long after they should end."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "A client opens by describing the solution they want. What does this most reliably indicate?",
+        "a": [
+          "They have diagnosed it well",
+          "They have already chosen, and the diagnosis is untested",
+          "They are difficult to work with",
+          "The engagement will be simple"
+        ],
+        "correct": 1,
+        "why": "A stated solution is a conclusion. The reasoning behind it has not yet been examined."
+      },
+      {
+        "q": "Which is the strongest signal that the stated problem is not the real one?",
+        "a": [
+          "The client is in a hurry",
+          "It has been solved before, more than once",
+          "The budget is small",
+          "Several teams are involved"
+        ],
+        "correct": 1,
+        "why": "Recurrence means previous solutions addressed symptoms. The cause survived them."
+      },
+      {
+        "q": "You discover mid-engagement that the problem was misdiagnosed. What is the best action?",
+        "a": [
+          "Finish the agreed work, then mention it",
+          "Raise it immediately",
+          "Quietly adjust the approach",
+          "Wait for the client to notice"
+        ],
+        "correct": 1,
+        "why": "The cost of raising it only increases. Early disclosure protects both the client and you."
+      }
+    ],
+    "sources": [
+      [
+        "Taiichi Ohno, Toyota Production System and the five whys method",
+        ".",
+        "Primary practitioner source"
+      ],
+      [
+        "Barbara Minto, The Pyramid Principle, on structured problem definition",
+        ".",
+        "Professional methodology"
+      ],
+      [
+        "Edgar Schein, Humble Inquiry and process consultation",
+        ".",
+        "Research institution"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "aa92fec1e5ae0b0a",
+    "reader_title": "How to find the real problem before you solve the wrong one",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "PSY-001",
+    "slug": "cognitive-load",
+    "day": 1,
+    "discipline": "psychology",
+    "group": 3,
+    "format": "rich",
+    "title": "Cognitive Load",
+    "level": "foundation",
+    "tags": [
+      "learning",
+      "attention",
+      "design"
+    ],
+    "read_mins": 4,
+    "word_count": 812,
+    "definition": "Cognitive load is how much your brain is holding at one moment. You can only hold a few things at a time, and once you go past that, you stop taking anything in.",
+    "thirty_sec": "You can keep only a handful of things in mind at once. Not dozens. A handful. Everything you are trying to understand, every instruction you are following, every distraction you are pushing aside, all draws on that same small space. Once the total goes past what fits, you do not half understand. Understanding stops. What you usually feel is not confusion but frustration or tiredness. This is why a badly written instruction is harder than a genuinely difficult idea, why interruptions cost so much, and why the best thing any teacher, designer or writer can do is take out whatever is not needed.",
+    "diagram": "bars",
+    "diagram_caption": "Three kinds of load share one limited channel. Only one of them is doing useful work.",
+    "real_example": "Compare two sets of assembly instructions for the same furniture. The first describes each step in text and refers to a diagram on another page. The second places a picture of each step beside the words describing it. The task, the parts and the difficulty are identical. The second is consistently easier, because the first forces you to hold the text in working memory while you search for the matching diagram, a cost known as the split-attention effect that has nothing to do with the furniture.",
+    "history": "Cognitive load theory was developed by the Australian educational psychologist John Sweller at the University of New South Wales from the late 1980s, building on earlier work on the limits of short-term memory, most famously George Miller's 1956 paper proposing that people can hold roughly seven items, plus or minus two, with later work suggesting the practical figure is smaller. Sweller's contribution was to connect those limits to instructional design, producing testable predictions about why some teaching materials work and others, covering identical content, do not.",
+    "why_matters": [
+      "It separates difficulty that is inherent to the material from difficulty you have accidentally added.",
+      "It explains why expertise changes what good instruction looks like, guidance that helps a novice can impede an expert.",
+      "It makes interruption cost visible: re-establishing context after a break reloads working memory from the start.",
+      "It applies far beyond teaching, to interfaces, forms, documents, dashboards and error messages."
+    ],
+    "signs": [
+      "Re-reading the same sentence several times without retaining it.",
+      "Understanding each step but losing the overall thread.",
+      "Fatigue that arrives faster than the difficulty of the task would explain.",
+      "Needing to hold a number, name or instruction in mind while hunting for something else.",
+      "Abandoning a form or process partway through."
+    ],
+    "personal": "You are following a recipe that lists all the ingredients at the top and the method below. Halfway through the method it refers to 'the reserved liquid', which was mentioned in step two. You scroll back, lose your place, and the pan catches. The recipe is not difficult. Its structure requires you to carry information forward through several unrelated steps, and working memory discards it while you are occupied.",
+    "workplace": "A new analyst is given a procedure document, three systems to cross-reference, a spreadsheet template and a deadline. They perform poorly and are judged to lack attention to detail. In fact they are holding the procedure, the system states and the template structure in working memory simultaneously, while suppressing the anxiety of being new. Reducing the task to one system at a time, with the procedure visible beside the work rather than in another document, usually resolves the performance problem without any change in the person.",
+    "risks": [
+      "Misreading overload as low ability, with consequences for the person's career.",
+      "Training that is delivered, assessed and forgotten, because it exceeded capacity during delivery.",
+      "Safety-critical errors in environments that are information-dense under time pressure.",
+      "Abandonment of forms, applications and processes at the point of highest load."
+    ],
+    "actions": [
+      "Put related information in the same place at the same time. Do not make people hold one thing while finding another.",
+      "Remove anything decorative that competes for attention with anything load-bearing.",
+      "Break a long sequence into steps with a visible position indicator.",
+      "Give novices worked examples before problems; give experts problems directly.",
+      "Write the instruction beside the thing it refers to, not in a separate document."
+    ],
+    "if_affected": [
+      "Externalise. Write down what you are holding in mind so that working memory does not have to.",
+      "Reduce to one task. Switching costs are paid in the same limited channel.",
+      "Take the break. Load does not clear through persistence.",
+      "If you are designing the material: assume overload is a design fault before assuming it is an audience fault."
+    ],
+    "misconception": "Not all cognitive load is bad. Load that is doing the work of learning, germane load, is the point of the exercise. Intrinsic load belongs to the material itself and cannot be removed without removing the content. What should be eliminated is extraneous load: effort imposed by presentation, structure and distraction rather than by the idea. 'Make it easier' does not mean 'make it shallower'.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Why Security Awareness Training Usually Fails",
+        "Training delivered at the end of a working day, in volume, exceeds the channel."
+      ],
+      [
+        "Automation Bias",
+        "Under load, people accept the machine's answer rather than evaluate it."
+      ],
+      [
+        "Second-Order Thinking",
+        "Requires holding several consequences in mind at once, which is why it is rare under pressure."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "A learner understands each step but cannot follow the overall argument. What does this most suggest?",
+        "a": [
+          "Low ability",
+          "Working memory is at capacity",
+          "Poor motivation",
+          "The content is too easy"
+        ],
+        "correct": 1,
+        "why": "Holding the thread while processing each step is an additional load. The steps are fine; the channel is full."
+      },
+      {
+        "q": "Which type of load should be designed out?",
+        "a": [
+          "Intrinsic",
+          "Germane",
+          "Extraneous",
+          "All of them"
+        ],
+        "correct": 2,
+        "why": "Extraneous load comes from presentation, not content. Intrinsic is the material; germane is the learning itself."
+      },
+      {
+        "q": "Why do worked examples help novices but can hinder experts?",
+        "a": [
+          "Experts read faster",
+          "Experts already hold the schema, so the example adds load without adding information",
+          "Novices prefer examples",
+          "Experts dislike instruction"
+        ],
+        "correct": 1,
+        "why": "Known as the expertise reversal effect: the same guidance that supports a novice becomes redundant processing for an expert."
+      }
+    ],
+    "sources": [
+      [
+        "John Sweller, UNSW Sydney, cognitive load theory",
+        "unsw.edu.au",
+        "Research institution, primary author of the theory"
+      ],
+      [
+        "George A. Miller (1956), 'The Magical Number Seven, Plus or Minus Two'",
+        ".",
+        "Primary research literature"
+      ],
+      [
+        "Centre for Education Statistics and Evaluation, NSW Department of Education, cognitive load theory in practice",
+        "education.nsw.gov.au",
+        "Government, applied guidance"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "e9f64d6667f28fa3",
+    "reader_title": "Why clever people switch off when you give them too much at once",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "LDR-002",
+    "slug": "delegation-is-not-abdication",
+    "day": 2,
+    "discipline": "leadership",
+    "group": 1,
+    "format": "rich",
+    "title": "Delegation Is Not Abdication",
+    "level": "foundation",
+    "tags": [
+      "management",
+      "trust",
+      "capability"
+    ],
+    "read_mins": 4,
+    "word_count": 793,
+    "definition": "Delegation means giving someone else responsibility for getting something done, while you stay answerable for the result. Abdication means handing over the work and walking away from what happens next.",
+    "thirty_sec": "Most managers who think they are bad at delegating are making one of two mistakes. Either they hand over the task but keep making every decision about it, which wears out both people and is really just supervision. Or they hand it over completely and only reappear when something goes wrong, which feels to the other person like being set up to fail. Good delegation sits between the two. You give away the decision, you say clearly where the limits are, and you stay answerable for how it turns out.",
+    "diagram": "levels",
+    "diagram_caption": "Four levels of delegation, from instruction to full ownership. Each is appropriate at a different stage of capability.",
+    "real_example": "A common failure pattern in professional services: a partner delegates a client deliverable to a senior analyst, then reviews every draft, rewrites sections personally, and ultimately presents it themselves. The analyst has learned nothing except that their work will be rewritten. The partner has absorbed the work anyway, at a higher charge-out rate, and will conclude that delegation does not work here. The delegation failed at the boundary-setting stage, not at the execution stage.",
+    "history": "The modern management literature on delegation grows out of mid-twentieth century work on span of control and the limits of hierarchical coordination. The distinction between responsibility, which can be distributed, and accountability, which cannot, is formalised in most professional governance frameworks, including those used in project management and corporate governance. The underlying idea is considerably older: command structures in military doctrine have long distinguished between delegating the execution of an intent and surrendering responsibility for achieving it.",
+    "why_matters": [
+      "A manager who cannot delegate becomes the limit on the team's capacity, permanently.",
+      "People develop by making decisions, not by executing someone else's decisions well.",
+      "Retention is strongly associated with autonomy. Capable people leave roles where they are not trusted to decide.",
+      "Decisions made closer to the information are usually better decisions."
+    ],
+    "signs": [
+      "You are the bottleneck on work you formally assigned to someone else.",
+      "Drafts return to you repeatedly for approval of minor choices.",
+      "You find yourself rewriting rather than commenting.",
+      "The person says 'let me check with you first' about matters they could decide.",
+      "You take work home that someone else was supposed to own."
+    ],
+    "personal": "You ask a colleague to prepare an analysis. You do not say what decision it supports, what good looks like, or what they may decide without asking. They produce something careful and wrong-shaped. You fix it yourself, conclude they are not ready, and delegate less next time. From their side, they were given a task with no visible target and then quietly judged against one. Neither of you is acting unreasonably, and the relationship is now worse.",
+    "workplace": "A programme director assigns a workstream to a manager with a one-line brief and a deadline. Three weeks later the workstream is heading somewhere the director did not intend. The director intervenes heavily, the manager's authority with their own team is undermined, and the recovery costs more than doing it personally would have. The missing element was never capability. It was an explicit statement of the boundaries within which the manager could decide without returning.",
+    "risks": [
+      "Burnout of the manager, who has retained the work and the oversight.",
+      "Stalled development of capable people, who stop being offered stretch.",
+      "Key-person dependency, where one individual holds the knowledge the organisation needs.",
+      "Poor decisions made far from the information because authority sits too high."
+    ],
+    "actions": [
+      "State the outcome, not the method. If you specify the method you have delegated a task, not a decision.",
+      "Name the boundaries explicitly: what they may decide alone, what requires consultation, what must come back to you.",
+      "Say what the work is for. Purpose lets a person make good judgement calls you did not anticipate.",
+      "Agree checkpoints in advance, so that contact is scheduled rather than anxious.",
+      "Let reversible decisions stand even when you would have chosen differently. This is where trust is actually built."
+    ],
+    "if_affected": [
+      "If you are over-delegating: reinstate checkpoints before reinstating control. Frequency, not authority, is usually the missing element.",
+      "If you are under-delegating: pick one piece of work and deliberately accept a result that is good rather than identical to yours.",
+      "If you are on the receiving end and unclear: ask directly what you may decide without checking. Most managers have never been asked and will answer.",
+      "If your work is routinely rewritten: ask to see the standard before you start, not after."
+    ],
+    "misconception": "Delegating does not mean the outcome no longer matters to you, and it does not mean you may never intervene. Accountability stays with you throughout; that is precisely what distinguishes it from abdication. The skill is choosing when to intervene, rarely, visibly, and for reasons you can explain, rather than continuously and invisibly.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Psychological Safety",
+        "People only exercise delegated authority where it is safe to be wrong."
+      ],
+      [
+        "Least Privilege",
+        "The same principle in a different domain: authority granted deliberately, not by default."
+      ],
+      [
+        "Second-Order Thinking",
+        "What happens to a team over two years when nobody is allowed to decide."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "What distinguishes delegation from abdication?",
+        "a": [
+          "The seniority of the person",
+          "Accountability is retained",
+          "The size of the task",
+          "Whether it is written down"
+        ],
+        "correct": 1,
+        "why": "Responsibility transfers. Accountability does not. Abdication transfers both and then disappears."
+      },
+      {
+        "q": "A manager rewrites every draft their team produces. What is the most likely cause?",
+        "a": [
+          "The team lacks ability",
+          "The standard was never made explicit before work began",
+          "The task is too complex",
+          "The deadline is too short"
+        ],
+        "correct": 1,
+        "why": "People cannot hit a target they have not seen. Rewriting after the fact teaches nothing about the standard."
+      },
+      {
+        "q": "The most important thing to state when delegating is:",
+        "a": [
+          "The deadline",
+          "The method",
+          "What they may decide without asking",
+          "The reporting format"
+        ],
+        "correct": 2,
+        "why": "Ambiguity about authority is the commonest failure. Everything else can be corrected; this one stalls the work."
+      }
+    ],
+    "sources": [
+      [
+        "Australian Institute of Company Directors, guidance on delegation and accountability",
+        "aicd.com.au",
+        "Industry body"
+      ],
+      [
+        "Harvard Business Review, management research on delegation and span of control",
+        "hbr.org",
+        "Professional research"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "76114684c8ca8045",
+    "reader_title": "How to hand over work without losing control of it",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "LDR-003",
+    "slug": "feedback-that-changes-behaviour",
+    "day": 3,
+    "discipline": "leadership",
+    "group": 1,
+    "format": "rich",
+    "title": "Feedback That Changes Behaviour",
+    "level": "foundation",
+    "tags": [
+      "communication",
+      "development",
+      "performance"
+    ],
+    "read_mins": 4,
+    "word_count": 769,
+    "definition": "Useful feedback tells someone exactly what they did, what effect it had, and arrives soon enough that they can still remember doing it.",
+    "thirty_sec": "Most feedback fails for reasons you can predict. It arrives months later in a review, when the person can no longer remember the moment. It describes who they are instead of what they did, so it lands as a judgement on their character. It gets wrapped so gently in praise that the message disappears. Or it describes how you felt without saying what caused the feeling, leaving the other person to guess. Feedback that changes anything names one specific thing that happened, says what it led to, and arrives while the memory is still fresh.",
+    "diagram": "timeline",
+    "diagram_caption": "The gap between the event and the feedback determines how much of it can be acted on.",
+    "real_example": "A widely observed pattern in annual performance reviews: a manager raises a concern about a presentation delivered eight months earlier. The employee cannot recall the presentation in detail, cannot reconstruct what they did, and experiences the comment as a judgement rather than information. The same observation, delivered the same afternoon, would have been specific, actionable and almost unremarkable. Nothing about the content changed. Only the delay did, and the delay converted information into criticism.",
+    "history": "Structured approaches to workplace feedback emerged alongside performance management systems in the mid-twentieth century. The influential shift came with research distinguishing feedback directed at the task from feedback directed at the self: the first improves performance, the second frequently harms it, because attention moves from the work to the ego. Work on growth and fixed mindsets by Carol Dweck reinforced the same distinction from a different direction, showing that praising effort and strategy produces different behaviour from praising ability.",
+    "why_matters": [
+      "Behaviour cannot change if the person does not know which behaviour is in question.",
+      "Delayed feedback is systematically less accurate, because memory of the event has degraded on both sides.",
+      "Feedback about identity triggers defence; feedback about actions invites adjustment.",
+      "The absence of feedback is itself a message, and it is usually read as approval."
+    ],
+    "signs": [
+      "Feedback that could apply to anyone: 'be more proactive', 'show more leadership'.",
+      "Comments about what someone is rather than what they did.",
+      "Praise, criticism, praise, delivered so smoothly the criticism is not registered.",
+      "First mention of a problem occurring in a formal review.",
+      "Feedback given about a person to others, but not to the person."
+    ],
+    "personal": "A colleague tells you that you need to communicate better. You agree, thank them, and have no idea what to do differently. Communicate better in which setting, with whom, doing what instead? The comment is accurate and useless. Compare: 'in Tuesday's meeting you answered the client's question about cost before they had finished asking it, and they stopped raising concerns after that.' You can act on the second today.",
+    "workplace": "A team member's work has been slipping for several months. Nobody says anything, because the right moment never arrives and the relationship is good. At the review it is raised formally, and the person is genuinely shocked, they had received no signal. The shock is justified. They were denied the information while it could still have been used, by colleagues who believed they were being kind. The kindness was for the person giving feedback, not the person receiving it.",
+    "risks": [
+      "Performance problems that become dismissals because nobody intervened early.",
+      "Legal and procedural exposure where formal action follows no documented informal feedback.",
+      "Capable people plateauing because nobody told them what was holding them back.",
+      "Resentment when an issue surfaces long after it could have been fixed."
+    ],
+    "actions": [
+      "Describe what you observed, not what you concluded. 'You interrupted twice' rather than 'you are dismissive'.",
+      "State the effect. The effect is the reason the behaviour matters and is usually the part that lands.",
+      "Deliver it within days, not months. Specificity decays quickly.",
+      "Separate feedback conversations from reward conversations. Combined, people hear only the reward.",
+      "Ask before advising. The person often knows what happened and why."
+    ],
+    "if_affected": [
+      "If you received vague feedback: ask for a specific example. You are entitled to it, and asking is not defensive.",
+      "If you received it late: ask to be told sooner next time, explicitly and without rancour.",
+      "If you reacted badly: return to it the following day. Acknowledging the reaction repairs more than the original misstep cost.",
+      "If you have been avoiding giving feedback: the cost of the conversation rises every week you delay."
+    ],
+    "misconception": "The 'feedback sandwich', praise, criticism, praise, is widely taught and poorly supported. Its predictable effect is that recipients learn to discount the praise as packaging and brace for the middle, which devalues genuine recognition. Being direct is not the same as being harsh. Clarity delivered with evident goodwill is almost always received better than careful indirection.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Psychological Safety",
+        "Feedback only flows upward where it is safe to deliver."
+      ],
+      [
+        "Delegation Is Not Abdication",
+        "Feedback is how delegated authority is calibrated over time."
+      ],
+      [
+        "Cognitive Load",
+        "Feedback delivered at the end of a long day exceeds the channel and is not retained."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "Which feedback is most likely to change behaviour?",
+        "a": [
+          "'You need to be more strategic'",
+          "'In Tuesday's meeting you answered before the client finished'",
+          "'Great work overall'",
+          "'Others have mentioned concerns'"
+        ],
+        "correct": 1,
+        "why": "It names an observable action at a specific moment. The others cannot be acted on."
+      },
+      {
+        "q": "Why is delayed feedback less effective?",
+        "a": [
+          "People forget it faster",
+          "Memory of the event has degraded, so it is heard as judgement rather than information",
+          "It is less polite",
+          "It takes longer to deliver"
+        ],
+        "correct": 1,
+        "why": "Without a recoverable memory of the event, there is nothing specific to adjust."
+      },
+      {
+        "q": "The main problem with the feedback sandwich is:",
+        "a": [
+          "It takes too long",
+          "Recipients learn to discount the praise as packaging",
+          "It is too direct",
+          "It only works with juniors"
+        ],
+        "correct": 1,
+        "why": "It devalues genuine recognition while making the criticism no easier to hear."
+      }
+    ],
+    "sources": [
+      [
+        "Carol S. Dweck, research on mindset, praise and performance",
+        ".",
+        "Research institution"
+      ],
+      [
+        "Fair Work Ombudsman, guidance on performance management in Australia",
+        "fairwork.gov.au",
+        "Government, regulatory context"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "eb27b835690f071b",
+    "reader_title": "How to give feedback that actually changes what people do",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "CON-002",
+    "slug": "scoping-the-most-commercially-important-conversation",
+    "day": 2,
+    "discipline": "consulting",
+    "group": 2,
+    "format": "rich",
+    "title": "Scoping: The Most Commercially Important Conversation",
+    "level": "foundation",
+    "tags": [
+      "commercial",
+      "scope",
+      "engagement"
+    ],
+    "read_mins": 4,
+    "word_count": 723,
+    "definition": "Scoping is agreeing what work you will do, what you will not do, what you need from the client, and what happens when any of that changes. You either settle it before you start, or you settle it later and pay for it yourself.",
+    "thirty_sec": "Almost every job that loses money was losing money from the day the scope was agreed. The work was not harder than expected. The boundary was never drawn. Nobody wrote down what was left out, what the client had to provide, or what would happen if an assumption turned out to be wrong. Then the job grew by small steps, each one too minor to argue about, until the profit was gone. The conversation that decides whether you make money is not the one about price. It is the one about limits.",
+    "diagram": "creep",
+    "diagram_caption": "Scope creep is rarely a single large change. It is many small ones that were each too minor to challenge.",
+    "real_example": "A fixed-price engagement to review a process. The scope says 'review current state and recommend improvements'. It does not say how many stakeholders, how many sites, which systems, or whether implementation planning is included. The client reasonably assumes a thorough job. The consultant reasonably assumed a focused one. Neither is dishonest. The gap between the two readings is absorbed entirely by the consultant, because they are the party who priced it.",
+    "history": "Formal scope management entered professional practice through engineering and construction contracting, where the cost of ambiguity is immediate and visible. Project management bodies of knowledge codified scope definition, work breakdown and change control as distinct disciplines. Professional services adopted the same structures more slowly, partly because knowledge work resists precise specification and partly because consultants are frequently rewarded for flexibility in the short term and penalised for it only later.",
+    "why_matters": [
+      "Scope determines profitability more than rate does. A good rate on unbounded work still loses money.",
+      "Clear exclusions protect the client as much as the provider, by making the commercial position visible.",
+      "Unmanaged expansion damages quality, because the same effort is spread across more work.",
+      "Disputes almost always trace back to an undocumented assumption, not to bad faith."
+    ],
+    "signs": [
+      "The proposal describes activities but not boundaries.",
+      "No exclusions are stated anywhere.",
+      "Client dependencies are assumed rather than listed.",
+      "Requests arrive framed as clarifications when they are additions.",
+      "The phrase 'while you're in there' appears."
+    ],
+    "personal": "You agree to help someone with a small piece of analysis. No boundary is discussed because it is small and the relationship is good. Three weeks later it has become an ongoing commitment with implied deadlines. There is no point at which anything unreasonable was requested, and no point at which you could gracefully stop, because no boundary was ever stated for the request to exceed.",
+    "workplace": "A six-week engagement includes 'stakeholder consultation'. The client's organisation turns out to have eleven relevant stakeholder groups across four states. The consultant absorbs the additional work to protect the relationship, then raises it at the end when recovery is impossible. The client is surprised and annoyed, because from their perspective the problem was never mentioned while something could have been done about it. Both parties leave the engagement worse disposed to each other than when it started.",
+    "risks": [
+      "Margin erosion to the point where successful delivery is still a financial loss.",
+      "Quality failure, as fixed effort is stretched across expanded work.",
+      "Relationship damage when the boundary is finally asserted under pressure.",
+      "Team burnout, absorbed quietly and often invisibly until someone resigns."
+    ],
+    "actions": [
+      "Write what is excluded, explicitly. Exclusions are more commercially protective than inclusions.",
+      "List client dependencies with dates: access, data, people, decisions.",
+      "State assumptions, and state what happens if each proves false.",
+      "Quantify anything countable: number of interviews, sites, systems, review rounds, workshops.",
+      "Agree the change mechanism before you need it, including who may authorise a variation."
+    ],
+    "if_affected": [
+      "If scope has already expanded: raise it now. The cost of raising it rises continuously.",
+      "Reconstruct the record. Emails and notes usually establish what was agreed, even without a formal document.",
+      "Separate what you will absorb as goodwill from what requires a variation, and say which is which.",
+      "Offer options rather than refusal: reduce elsewhere, extend time, or vary the fee."
+    ],
+    "misconception": "Tight scoping is often thought to signal inflexibility or distrust. In practice, clients with any procurement experience read a clear scope as professionalism, because it tells them exactly what they are buying. The genuinely difficult clients are not those who negotiate scope, they are those who prefer it left vague.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "The Problem Behind the Problem",
+        "Scoping the wrong problem precisely is worse than scoping the right one loosely."
+      ],
+      [
+        "Sunk Cost and the Courage to Stop",
+        "Why expanded engagements continue long past the point of viability."
+      ],
+      [
+        "Pricing Is a Strategic Decision",
+        "Price and scope are one decision, not two."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "Which has the greatest effect on engagement profitability?",
+        "a": [
+          "The daily rate",
+          "The boundary of the scope",
+          "The client's size",
+          "The payment terms"
+        ],
+        "correct": 1,
+        "why": "A strong rate applied to unbounded work still loses money. The boundary governs total effort."
+      },
+      {
+        "q": "What is the most protective element of a scope document?",
+        "a": [
+          "The activity list",
+          "The exclusions",
+          "The timeline",
+          "The team structure"
+        ],
+        "correct": 1,
+        "why": "Inclusions describe intent. Exclusions resolve the arguments that actually occur."
+      },
+      {
+        "q": "When should the first small scope expansion be raised?",
+        "a": [
+          "At the end of the engagement",
+          "Immediately",
+          "At the next steering meeting",
+          "Only if it recurs"
+        ],
+        "correct": 1,
+        "why": "The first one establishes the precedent. Accepting it silently authorises the rest."
+      }
+    ],
+    "sources": [
+      [
+        "Project Management Institute, scope management and change control",
+        "pmi.org",
+        "Industry body"
+      ],
+      [
+        "Australian Consumer Law, provisions on services and misleading conduct",
+        "accc.gov.au",
+        "Regulator"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "1234f1edd4a685f1",
+    "reader_title": "Why the scope conversation decides whether you make money",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "CON-003",
+    "slug": "the-hypothesis-driven-approach",
+    "day": 3,
+    "discipline": "consulting",
+    "group": 2,
+    "format": "rich",
+    "title": "The Hypothesis-Driven Approach",
+    "level": "intermediate",
+    "tags": [
+      "problem solving",
+      "analysis",
+      "efficiency"
+    ],
+    "read_mins": 4,
+    "word_count": 750,
+    "definition": "Working from a hypothesis means you start by saying what you think the answer probably is, then design the quickest test that could prove you wrong. The alternative is gathering information first and hoping an answer turns up.",
+    "thirty_sec": "There are two ways to tackle a hard question. You can collect everything that might matter and look for patterns. That feels thorough, and it is painfully slow, because there is no end to what might matter. Or you can say early and openly what you think the answer is, work out what evidence would prove you wrong, and go and get that. The second feels presumptuous. It is usually faster, more rigorous and easier for someone else to check, because at every point you know why you are looking at what you are looking at.",
+    "diagram": "paths",
+    "diagram_caption": "Boiling the ocean versus hypothesis-driven work: the same question, two very different paths.",
+    "real_example": "Asked why a division's margin has fallen, the data-first approach requests five years of financials across every product and region, and spends three weeks building a model. The hypothesis-driven approach states a candidate answer on day one, margin has fallen because discounting increased in one segment, identifies the three figures that would disprove it, and has an answer or a better hypothesis by day three. If the first hypothesis is wrong, that is not failure. Eliminating it quickly is the method working.",
+    "history": "The approach descends directly from the scientific method, where a hypothesis is valuable precisely because it is falsifiable. Karl Popper's argument that science advances by attempted refutation rather than accumulated confirmation is its philosophical core. Its adoption in management consulting is strongly associated with McKinsey and with Barbara Minto's Pyramid Principle, which applied the same logic to structuring communication: state the answer first, then support it.",
+    "why_matters": [
+      "It bounds the work. Without a hypothesis there is no principled reason to stop collecting data.",
+      "It makes analysis reviewable. A colleague can challenge a stated hypothesis; they cannot challenge an unfocused search.",
+      "It surfaces disagreement early, while changing direction is still cheap.",
+      "It prevents the common failure of a large, accurate analysis that answers no decision."
+    ],
+    "signs": [
+      "Nobody can state what the analysis is testing.",
+      "Data collection continues without a defined stopping point.",
+      "The question 'what would change our mind?' has no answer.",
+      "Findings are assembled at the end and a conclusion is fitted to them.",
+      "Work expands because every stakeholder adds something that might be relevant."
+    ],
+    "personal": "You are asked to work out why a process takes so long. You begin by mapping every step in detail. Two weeks later you have an excellent map and no conclusion. Had you started with 'I think the delay is concentrated in the approval step' you would have measured that step on day one, and either confirmed it or been pointed somewhere better within hours.",
+    "workplace": "A team is asked to investigate declining customer satisfaction. Without a hypothesis they commission a survey, analyse complaints, interview staff and review competitors. Four weeks later they present a comprehensive picture and no recommendation, because nothing in the work was designed to discriminate between causes. A hypothesis-driven team would have proposed two or three candidate causes in the first meeting and designed each analysis to eliminate one.",
+    "risks": [
+      "Expensive analysis that arrives after the decision has already been made.",
+      "Analysis paralysis, where more data consistently feels safer than a conclusion.",
+      "Confirmation bias, where the hypothesis is defended rather than tested, the method's own principal failure mode.",
+      "Scope expansion, because an unbounded question invites unbounded contribution."
+    ],
+    "actions": [
+      "State the hypothesis in one sentence, in writing, before analysis begins.",
+      "Ask what evidence would disprove it. If nothing could, it is not a hypothesis.",
+      "Design the cheapest test that could kill it, and run that first.",
+      "Set a decision point: by this date we confirm, revise or abandon.",
+      "Assign someone to argue against it explicitly, so that disconfirming evidence has an advocate."
+    ],
+    "if_affected": [
+      "If you have been collecting data without a hypothesis: stop and write one now, using what you already have.",
+      "If your hypothesis has survived everything: check whether you have genuinely tested it or only sought support.",
+      "If stakeholders keep adding scope: a stated hypothesis gives you a principled basis to decline.",
+      "If the hypothesis was wrong: present the elimination as a finding. It has value and it is honest."
+    ],
+    "misconception": "Starting with a hypothesis is not prejudging. A hypothesis held loosely and tested hard is the opposite of a conclusion defended. The genuine risk is confirmation bias, and the defence against it is procedural: write down in advance what would prove you wrong, and assign someone to look for it.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "The Problem Behind the Problem",
+        "A hypothesis about the wrong problem is tested efficiently and uselessly."
+      ],
+      [
+        "Confirmation Bias",
+        "The principal failure mode of this method, and the reason falsification must be designed in."
+      ],
+      [
+        "Second-Order Thinking",
+        "Good hypotheses frequently concern consequences rather than causes."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "What makes a statement a hypothesis rather than an opinion?",
+        "a": [
+          "It is written down",
+          "Evidence could disprove it",
+          "A senior person agrees",
+          "It is supported by data"
+        ],
+        "correct": 1,
+        "why": "Falsifiability is the defining property. If nothing could refute it, it cannot be tested."
+      },
+      {
+        "q": "Your hypothesis is disproved in week one. What has happened?",
+        "a": [
+          "The approach failed",
+          "The approach worked and saved several weeks",
+          "You should defend it",
+          "The question was wrong"
+        ],
+        "correct": 1,
+        "why": "Rapid elimination is the point. The alternative is discovering it in week six."
+      },
+      {
+        "q": "The principal risk of hypothesis-driven work is:",
+        "a": [
+          "It takes too long",
+          "Confirmation bias",
+          "It needs more data",
+          "It is hard to explain"
+        ],
+        "correct": 1,
+        "why": "Having stated an answer, people tend to seek support for it. Designing the falsification test in advance is the defence."
+      }
+    ],
+    "sources": [
+      [
+        "Barbara Minto, The Pyramid Principle",
+        ".",
+        "Professional methodology"
+      ],
+      [
+        "Karl Popper, The Logic of Scientific Discovery, on falsifiability",
+        ".",
+        "Primary research literature"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "048f32d9b10ac4c2",
+    "reader_title": "How to get to the answer in days instead of weeks",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "PSY-002",
+    "slug": "confirmation-bias",
+    "day": 2,
+    "discipline": "psychology",
+    "group": 3,
+    "format": "rich",
+    "title": "Confirmation Bias",
+    "level": "foundation",
+    "tags": [
+      "bias",
+      "reasoning",
+      "decision making"
+    ],
+    "read_mins": 4,
+    "word_count": 726,
+    "definition": "Confirmation bias is the habit of looking for, noticing and remembering whatever backs up what you already think, while paying far less attention to anything that argues against it.",
+    "thirty_sec": "It is not that we refuse to look at evidence that disagrees with us. It is that we never quite get there. We search using words that assume our answer. We read the article that agrees with us closely and skim the one that does not. We hold the opposing study to a higher standard, finding real flaws we would never have gone looking for if it had agreed with us. Every step feels like ordinary careful thinking. What comes out is a conclusion that feels well researched but was mostly decided before the research started.",
+    "diagram": "filter",
+    "diagram_caption": "The same evidence, filtered at four stages: search, attention, interpretation and recall.",
+    "real_example": "A frequently replicated experimental pattern: participants who hold opposing views on a contested issue are shown the same mixed body of evidence. Both groups report that the evidence strengthened their original position. They are not lying. Each group examined the studies supporting the other side more critically, found genuine methodological weaknesses, and discounted them, while reading the supportive studies without that scrutiny. The asymmetry in rigour, not the evidence, produced the divergence.",
+    "history": "The term was popularised by the English psychologist Peter Wason, whose selection task in the 1960s demonstrated that people systematically test rules by seeking confirming instances rather than the disconfirming ones that would actually be informative. The underlying observation is far older, Francis Bacon described the same tendency in 1620, but Wason gave it an experimental form that could be measured and replicated.",
+    "why_matters": [
+      "It operates during research, so it produces conclusions that feel evidence-based.",
+      "It is not corrected by intelligence or expertise; expertise supplies better reasons for the conclusion already held.",
+      "It compounds in groups, where shared assumptions go unchallenged and feel like consensus.",
+      "It interacts with recommendation algorithms, which supply confirming material automatically."
+    ],
+    "signs": [
+      "Your search terms contain your conclusion.",
+      "You can state the strongest argument for your position but not against it.",
+      "Disconfirming sources are dismissed on grounds you have not applied to supporting ones.",
+      "Everyone you consulted agreed with you.",
+      "You cannot recall the last time evidence changed your mind about anything significant."
+    ],
+    "personal": "You are considering a purchase and search for reviews. You type the product name with the word 'review', click the first few results, and find them broadly positive. You feel you have done your research. In fact you searched in a way that surfaces promotional content, read the favourable results more carefully, and attributed the critical ones to unusual circumstances. Searching the product name with the word 'problems' would have taken the same two minutes and produced a different picture.",
+    "workplace": "A team has committed publicly to a technology choice. Subsequent evidence is interpreted through that commitment: successes are attributed to the technology, failures to implementation or user error. No individual judgement is unreasonable. The accumulated effect is that the decision becomes unreviewable, and the review that eventually occurs is triggered by failure rather than by evidence.",
+    "risks": [
+      "Confident decisions built on evidence that was systematically filtered.",
+      "Strategic errors that were foreseeable from information the organisation already held.",
+      "Risk assessments that under-weight the scenario nobody wanted to consider.",
+      "Recruitment and performance judgements shaped by an early impression."
+    ],
+    "actions": [
+      "Search for the opposite. If you searched 'why X works', also search 'why X fails'.",
+      "Write down in advance what evidence would change your mind. If nothing would, you are not reasoning.",
+      "Apply the same standard to both sides. Ask whether you would accept this methodology if it disagreed with you.",
+      "Assign someone to argue the opposing case, formally, so dissent is a role rather than an act of courage.",
+      "Seek out the most credible opponent of your view, not the weakest."
+    ],
+    "if_affected": [
+      "Notice the irritation. Resistance to contrary evidence is felt before it is reasoned.",
+      "Separate the conclusion from your identity. The difficulty is usually about being wrong, not about the evidence.",
+      "Ask what the strongest version of the opposing argument is, and state it in your own words.",
+      "Deliberately consult someone who disagrees, and let them finish."
+    ],
+    "misconception": "Confirmation bias is not stubbornness and not dishonesty. It operates during information gathering and interpretation, largely outside awareness, which is why the person affected experiences themselves as being unusually thorough. It cannot be defeated by resolving to be open-minded; it is reduced only by procedures that force disconfirming evidence into view.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "The Hypothesis-Driven Approach",
+        "Why the falsification test must be designed before the analysis starts."
+      ],
+      [
+        "Second-Order Thinking",
+        "Requires considering consequences you would rather not find."
+      ],
+      [
+        "Base Rates: The Outside View",
+        "A structural correction for conclusions that feel well-supported."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "Two groups see identical mixed evidence on a contested issue. What usually happens?",
+        "a": [
+          "Both moderate",
+          "Both become more confident in their original view",
+          "They converge",
+          "They reject the evidence"
+        ],
+        "correct": 1,
+        "why": "Each scrutinises opposing evidence harder. The asymmetry in rigour, not the evidence, drives them apart."
+      },
+      {
+        "q": "Which best reduces confirmation bias?",
+        "a": [
+          "Being aware of it",
+          "Writing down in advance what would change your mind",
+          "Gathering more data",
+          "Consulting more people"
+        ],
+        "correct": 1,
+        "why": "Awareness alone is a weak defence. A pre-committed falsification criterion is procedural and works."
+      },
+      {
+        "q": "Does expertise protect against confirmation bias?",
+        "a": [
+          "Yes, substantially",
+          "No, it supplies better reasons for the existing conclusion",
+          "Only in technical fields",
+          "Only with training"
+        ],
+        "correct": 1,
+        "why": "Greater knowledge enables more sophisticated justification of a conclusion already reached."
+      }
+    ],
+    "sources": [
+      [
+        "Peter C. Wason, selection task research on hypothesis testing",
+        ".",
+        "Primary research literature"
+      ],
+      [
+        "Daniel Kahneman, Thinking, Fast and Slow",
+        ".",
+        "Professional research"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "84881cd63f8f5c57",
+    "reader_title": "Why your research keeps agreeing with you",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "id": "PSY-003",
+    "slug": "habits-cue-routine-reward",
+    "day": 3,
+    "discipline": "psychology",
+    "group": 3,
+    "format": "rich",
+    "title": "Habits: Cue, Routine, Reward",
+    "level": "foundation",
+    "tags": [
+      "behaviour",
+      "change",
+      "learning"
+    ],
+    "read_mins": 4,
+    "word_count": 736,
+    "definition": "A habit is something you do automatically when a familiar trigger shows up. You barely decide to do it, and it sticks because something rewarding followed it last time.",
+    "thirty_sec": "Habits run on a loop. Something in your surroundings sets it off, maybe a time of day, a place, a feeling, or whatever you just finished doing. The behaviour follows with little or no thinking. Something rewarding happens, and the link gets stronger. Here is why that matters. Willpower is the wrong tool, because willpower works on decisions, and a habit is exactly the thing that has stopped being a decision. If you want to change one, change what sets it off or what you get from it, rather than arguing with yourself every time it fires.",
+    "diagram": "loop",
+    "diagram_caption": "The habit loop. Intervention at the cue is substantially easier than intervention at the routine.",
+    "real_example": "A commonly reported experience when relocating: long-standing habits break spontaneously, without effort or intention. The behaviour did not weaken; its cues disappeared. The kitchen, the route, the time of day, the sequence of preceding actions, all changed at once. This is why advice to pair habit change with an environmental change is more effective than advice to try harder, and why habits re-establish themselves when the old environment returns.",
+    "history": "The neurological basis of habit formation was established substantially through research at MIT in the 1990s showing that as a behaviour becomes habitual, activity shifts from brain regions associated with deliberation toward the basal ganglia, associated with automatic sequences. The cue-routine-reward framing was popularised for general audiences by Charles Duhigg, and extended by James Clear's emphasis on reducing friction and designing environments rather than relying on motivation.",
+    "why_matters": [
+      "A large share of daily behaviour is habitual, so small changes compound substantially over time.",
+      "Habits persist when motivation does not, which makes them more reliable than intention.",
+      "They free working memory. An automatic behaviour costs almost no attention.",
+      "They explain why advice to 'try harder' reliably fails: the behaviour is not being decided."
+    ],
+    "signs": [
+      "You perform the behaviour without recalling having decided to.",
+      "It occurs at consistent times, places or after consistent preceding actions.",
+      "You notice only after completing it.",
+      "It reappears under stress or fatigue, when deliberate control is weakest.",
+      "It breaks spontaneously when your routine or location changes."
+    ],
+    "personal": "You decide to read more. You intend to read in the evening. Most evenings it does not happen, because the cue in that moment, sitting down, reaching for the nearest device, already triggers a different, faster-rewarding routine. Placing the book on the chair and the phone in another room changes the behaviour with no additional willpower, because it alters which routine the cue makes easiest.",
+    "workplace": "An organisation introduces a new process. Training is delivered and understood. Within weeks people revert, not through resistance but because the old cues remain: the same system opens first, the same email arrives, the same colleague asks in the same way. Successful process change almost always involves changing what triggers the behaviour, not only explaining the new behaviour.",
+    "risks": [
+      "Attributing habitual failure to character, which is demoralising and inaccurate.",
+      "Change programmes that teach new behaviour while leaving every old cue in place.",
+      "Compounding harm from small automatic behaviours that are individually trivial.",
+      "Relapse during stress, mistaken for lack of commitment."
+    ],
+    "actions": [
+      "Identify the cue precisely. Note time, place, preceding action, emotional state and who was present.",
+      "Change the environment before changing the intention. Move the object, alter the route, reorder the sequence.",
+      "Add friction to behaviours you want less of, and remove it from those you want more of.",
+      "Attach a new habit to an existing stable cue rather than creating a new trigger.",
+      "Keep the reward. Substituting the routine while preserving the reward is more durable than removing both."
+    ],
+    "if_affected": [
+      "If a habit resists change: you are probably intervening at the routine. Move to the cue.",
+      "If you relapsed under stress: expect this. Deliberate control weakens first under load.",
+      "If a new habit will not hold: the cue is likely unstable. Anchor it to something that happens every day regardless.",
+      "If you are designing for others: assume no motivation and no attention, and design accordingly."
+    ],
+    "misconception": "The claim that a habit forms in twenty-one days has no sound basis. Research examining habit formation in everyday conditions found a wide range, commonly averaging around two months and varying enormously by behaviour and individual. The more useful finding is that missing a single day does not meaningfully impair formation, which matters because the belief that it does causes people to abandon the attempt entirely.",
+    "facts_status": "PENDING SOURCED EVIDENCE",
+    "related": [
+      [
+        "Cognitive Load",
+        "Habits are efficient precisely because they consume almost no working memory."
+      ],
+      [
+        "Why Security Awareness Training Usually Fails",
+        "Knowledge without a cue change does not alter behaviour."
+      ],
+      [
+        "Automation Bias",
+        "Habitual acceptance of a system's output, formed by repeated low-cost success."
+      ]
+    ],
+    "quiz": [
+      {
+        "q": "Why does willpower work poorly for changing habits?",
+        "a": [
+          "It is finite",
+          "Habits are not decisions, and willpower operates on decisions",
+          "People lack discipline",
+          "Habits are genetic"
+        ],
+        "correct": 1,
+        "why": "A habit is a behaviour that has stopped being deliberated. Willpower has nothing to act on."
+      },
+      {
+        "q": "Why do habits often break when you move house?",
+        "a": [
+          "The behaviour weakens",
+          "The cues disappear",
+          "Motivation increases",
+          "Routines become simpler"
+        ],
+        "correct": 1,
+        "why": "Place, time and preceding actions all change simultaneously, removing the triggers."
+      },
+      {
+        "q": "Is the twenty-one-day rule supported by evidence?",
+        "a": [
+          "Yes",
+          "No, the range is wide and commonly averages around two months",
+          "Only for simple habits",
+          "Only with daily repetition"
+        ],
+        "correct": 1,
+        "why": "Everyday-conditions research found wide variation. Missing one day does not meaningfully impair formation."
+      }
+    ],
+    "sources": [
+      [
+        "Ann M. Graybiel, MIT, research on the basal ganglia and habit formation",
+        "mit.edu",
+        "Research institution"
+      ],
+      [
+        "Phillippa Lally et al., University College London, habit formation in the real world",
+        "ucl.ac.uk",
+        "Primary research literature"
+      ]
+    ],
+    "status": "approved",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-27",
+    "evidence_checked_by": "Baber Bhatti",
+    "evidence_checked_at": "2026-11-27",
+    "domain_reviewed_by": "Baber Bhatti",
+    "domain_reviewed_at": "2026-11-27",
+    "approved_by": "Baber Bhatti",
+    "approved_at": "2026-11-27",
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "1.0",
+    "last_reviewed": "2026-11-27",
+    "next_review": "2027-05-27",
+    "content_hash": "26299789c48116d3",
+    "reader_title": "Why willpower fails and changing your kitchen works",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "g3_verdict": "A"
+  },
+  {
+    "term": "Ubiquitous",
+    "pron": "yoo-BIK-wit-us",
+    "type": "adjective",
+    "meaning": "Found everywhere, or seeming to be.",
+    "use": "Mobile phones are ubiquitous now. You see them in every pocket, on every train, in every meeting.",
+    "origin": "From the Latin ubique, meaning everywhere.",
+    "tip": "Use it when something is so common you stop noticing it.",
+    "id": "WRD-001",
+    "slug": "ubiquitous",
+    "day": 1,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "d7766a38d9ffa277"
+  },
+  {
+    "term": "Mitigate",
+    "pron": "MIT-ig-ate",
+    "type": "verb",
+    "meaning": "To make something bad less severe.",
+    "use": "We cannot stop the risk entirely, but we can mitigate it by backing up the data every night.",
+    "origin": "From the Latin mitigare, to soften.",
+    "tip": "People often confuse this with militate, which means to act against something. Different word.",
+    "id": "WRD-002",
+    "slug": "mitigate",
+    "day": 2,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "b416fd0a81422bf8"
+  },
+  {
+    "term": "Pragmatic",
+    "pron": "prag-MAT-ik",
+    "type": "adjective",
+    "meaning": "Dealing with things in a practical way rather than a theoretical one.",
+    "use": "She took a pragmatic view. The perfect solution would take a year, so she shipped the good one in a month.",
+    "origin": "From the Greek pragma, meaning a deed or a thing done.",
+    "tip": "A useful compliment at work. It says you get things done without sounding careless.",
+    "id": "WRD-003",
+    "slug": "pragmatic",
+    "day": 3,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "4895ebe711494140"
+  },
+  {
+    "term": "Nuance",
+    "pron": "NYOO-ahnss",
+    "type": "noun",
+    "meaning": "A small difference in meaning or tone that matters.",
+    "use": "His argument missed the nuance. The policy does not ban the practice, it only limits when you can use it.",
+    "origin": "From the French nuance, a shade of colour.",
+    "tip": "If you say something lacks nuance, you are saying it is too simple to be true.",
+    "id": "WRD-004",
+    "slug": "nuance",
+    "day": 4,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "767fe3fe19ce74f6"
+  },
+  {
+    "term": "Resilient",
+    "pron": "ri-ZIL-ee-ent",
+    "type": "adjective",
+    "meaning": "Able to recover quickly after something goes wrong.",
+    "use": "The system is resilient. One server failed on Tuesday and nobody using it noticed.",
+    "origin": "From the Latin resilire, to leap back.",
+    "tip": "Resilient is not the same as strong. Strong resists damage. Resilient recovers from it.",
+    "id": "WRD-005",
+    "slug": "resilient",
+    "day": 5,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "895d33706aa4968c"
+  },
+  {
+    "term": "Candid",
+    "pron": "KAN-did",
+    "type": "adjective",
+    "meaning": "Honest and direct, especially when that is uncomfortable.",
+    "use": "Can I be candid? The deadline is not realistic and everyone in this room knows it.",
+    "origin": "From the Latin candidus, meaning white or pure.",
+    "tip": "Asking permission to be candid usually makes people listen harder.",
+    "id": "WRD-006",
+    "slug": "candid",
+    "day": 6,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "c9ea9bea4ca98a22"
+  },
+  {
+    "term": "Scrutiny",
+    "pron": "SKROO-tin-ee",
+    "type": "noun",
+    "meaning": "Careful and critical examination.",
+    "use": "The numbers did not survive scrutiny. Once we checked the source, two of them were estimates.",
+    "origin": "From the Latin scrutari, to search or sort through rubbish.",
+    "tip": "Things that fall apart under scrutiny were never solid. They were just unexamined.",
+    "id": "WRD-007",
+    "slug": "scrutiny",
+    "day": 7,
+    "discipline": "word",
+    "discipline_label": "Word of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "word"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "23b851b641793735"
+  },
+  {
+    "term": "Kick the can down the road",
+    "meaning": "To delay dealing with a problem instead of solving it now.",
+    "use": "We have kicked this can down the road for three budgets. The repair is going to cost more every year we wait.",
+    "origin": "From the children's street game of kicking a tin can along as you walk. American political writing picked it up in the 1980s.",
+    "watch": "It is always a criticism. Nobody kicks the can down the road on purpose and feels good about it.",
+    "id": "IDM-001",
+    "slug": "kick-the-can-down-the-road",
+    "day": 1,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "425d8421b91967ca"
+  },
+  {
+    "term": "Move the goalposts",
+    "meaning": "To change the rules or targets after someone has already started working towards them.",
+    "use": "We agreed the scope in March. Asking for three more sites in June is moving the goalposts.",
+    "origin": "From football. If someone shifts the goal while you are running at it, you cannot score.",
+    "watch": "Useful at work because it names an unfair change without accusing anyone of lying.",
+    "id": "IDM-002",
+    "slug": "move-the-goalposts",
+    "day": 2,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "144647f010fd4b16"
+  },
+  {
+    "term": "The elephant in the room",
+    "meaning": "An obvious problem everybody can see and nobody will mention.",
+    "use": "Shall we talk about the elephant in the room? Two people have resigned this month.",
+    "origin": "The image appears in Russian writing from the 1800s and became common English usage in the late 1900s.",
+    "watch": "Naming the elephant is often the most useful thing anyone says in a meeting.",
+    "id": "IDM-003",
+    "slug": "the-elephant-in-the-room",
+    "day": 3,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "de11d3902c0484b4"
+  },
+  {
+    "term": "Boil the ocean",
+    "meaning": "To attempt something impossibly large when a smaller effort would do.",
+    "use": "We do not need to boil the ocean. Pick one team, try it for a month, then decide.",
+    "origin": "Business jargon, though the phrase has been traced to earlier humorous use about impossible tasks.",
+    "watch": "Common in consulting. It is a polite way of saying your plan is too big to finish.",
+    "id": "IDM-004",
+    "slug": "boil-the-ocean",
+    "day": 4,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "cd1487629ab677ed"
+  },
+  {
+    "term": "Put a pin in it",
+    "meaning": "To pause a topic deliberately, intending to return to it.",
+    "use": "Good point, but let us put a pin in it and finish the budget first.",
+    "origin": "Likely from pinning a note to a board so it is not lost.",
+    "watch": "Only honest if someone writes it down. Otherwise it is a polite way of dropping the subject.",
+    "id": "IDM-005",
+    "slug": "put-a-pin-in-it",
+    "day": 5,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "790805a37a7bc1b8"
+  },
+  {
+    "term": "Learn the ropes",
+    "meaning": "To learn how something is done, especially a new job.",
+    "use": "Give her a month to learn the ropes before you judge the output.",
+    "origin": "From sailing ships, where a new sailor had to learn which rope controlled which sail.",
+    "watch": "Friendly and encouraging. It assumes the person will get there.",
+    "id": "IDM-006",
+    "slug": "learn-the-ropes",
+    "day": 6,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "d48d4cacc0a6695e"
+  },
+  {
+    "term": "Throw someone under the bus",
+    "meaning": "To blame or sacrifice someone to protect yourself.",
+    "use": "He threw the whole team under the bus in that meeting rather than admit he approved it.",
+    "origin": "British usage from the 1980s, spreading through American politics and sport.",
+    "watch": "A serious accusation. Only use it when you mean it.",
+    "id": "IDM-007",
+    "slug": "throw-someone-under-the-bus",
+    "day": 7,
+    "discipline": "idiom",
+    "discipline_label": "Idiom of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "idiom"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "a704e085de394fe3"
+  },
+  {
+    "term": "A stitch in time saves nine",
+    "meaning": "Fixing a small problem now prevents a much bigger one later.",
+    "use": "Replacing one worn tyre costs a little. Waiting until it fails on the motorway costs a great deal more.",
+    "origin": "Recorded in English collections from the 1700s. The image is sewing a small tear before it spreads.",
+    "think": "Almost every expensive failure started as something cheap that somebody put off.",
+    "id": "PRV-001",
+    "slug": "a-stitch-in-time-saves-nine",
+    "day": 1,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "6b775a40f3e0dd60"
+  },
+  {
+    "term": "Don't count your chickens before they hatch",
+    "meaning": "Do not rely on something good until it has actually happened.",
+    "use": "The contract is not signed. Let us not count our chickens and start hiring yet.",
+    "origin": "Traced to Aesop's fables and recorded in English by the 1500s.",
+    "think": "Useful discipline in business. Treat a verbal yes as interest, not as revenue.",
+    "id": "PRV-002",
+    "slug": "don-t-count-your-chickens-before-they-hatch",
+    "day": 2,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "6036c37b8ad4b1c7"
+  },
+  {
+    "term": "The best time to plant a tree was twenty years ago. The second best time is now.",
+    "meaning": "Starting late is far better than not starting.",
+    "use": "I know I should have begun saving at twenty-five. I am starting this month anyway.",
+    "origin": "Commonly described as a Chinese proverb, though the attribution is not well evidenced.",
+    "think": "Regret about the lost twenty years is not a reason to lose another one.",
+    "id": "PRV-003",
+    "slug": "the-best-time-to-plant-a-tree-was-twenty-years-ago-the-secon",
+    "day": 3,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "0725aa812dcb6ccf"
+  },
+  {
+    "term": "Measure twice, cut once",
+    "meaning": "Check carefully before you do something you cannot undo.",
+    "use": "Read the contract again before you sign. Measure twice, cut once.",
+    "origin": "A carpenter's rule, recorded in English proverb collections from the 1600s.",
+    "think": "The real lesson is to know which decisions are reversible and which are not.",
+    "id": "PRV-004",
+    "slug": "measure-twice-cut-once",
+    "day": 4,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "6c070fb6a4f3fab3"
+  },
+  {
+    "term": "If you want to go fast, go alone. If you want to go far, go together.",
+    "meaning": "Working alone is quicker in the short term. Working with others achieves more over time.",
+    "use": "I could build this in a weekend by myself, but then only I would understand it.",
+    "origin": "Usually described as an African proverb. The specific source is not well established.",
+    "think": "Worth asking at the start of any project which one you actually need.",
+    "id": "PRV-005",
+    "slug": "if-you-want-to-go-fast-go-alone-if-you-want-to-go-far-go-tog",
+    "day": 5,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "f033f6595a7fe127"
+  },
+  {
+    "term": "Give a man a fish and you feed him for a day. Teach a man to fish and you feed him for a lifetime.",
+    "meaning": "Teaching someone a skill helps them far more than solving the problem for them.",
+    "use": "I stopped fixing their reports. I sat down and showed them how the formula works instead.",
+    "origin": "Appears in English writing from the 1800s, often attributed to older sources without firm evidence.",
+    "think": "This is the whole argument for delegation, and the reason it feels slow at first.",
+    "id": "PRV-006",
+    "slug": "give-a-man-a-fish-and-you-feed-him-for-a-day-teach-a-man-to-",
+    "day": 6,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "0c144f3ed81362aa"
+  },
+  {
+    "term": "Nothing ventured, nothing gained",
+    "meaning": "You cannot win anything if you never take a risk.",
+    "use": "Apply for it. They might say no, but they definitely will if you do not ask.",
+    "origin": "A version appears in Chaucer in the 1300s. The modern wording settled by the 1600s.",
+    "think": "True, and worth pairing with a sense of which risks you can afford to lose.",
+    "id": "PRV-007",
+    "slug": "nothing-ventured-nothing-gained",
+    "day": 7,
+    "discipline": "proverb",
+    "discipline_label": "Proverb of the Day",
+    "format": "micro",
+    "group": 0,
+    "level": "everyday",
+    "tags": [
+      "proverb"
+    ],
+    "read_mins": 1,
+    "status": "draft",
+    "lifecycle_states": [
+      "draft",
+      "evidence_checked",
+      "domain_reviewed",
+      "approved",
+      "scheduled",
+      "published",
+      "superseded",
+      "withdrawn"
+    ],
+    "drafted_by": "AI-assisted (A01)",
+    "drafted_at": "2026-11-28",
+    "evidence_checked_by": null,
+    "evidence_checked_at": null,
+    "domain_reviewed_by": null,
+    "domain_reviewed_at": null,
+    "approved_by": null,
+    "approved_at": null,
+    "display_author": null,
+    "superseded_by": null,
+    "withdrawn_reason": null,
+    "version": "0.1",
+    "language_standard": "v1.1 no-long-dash, plain English",
+    "content_hash": "86a63136f3922ded"
+  }
+]

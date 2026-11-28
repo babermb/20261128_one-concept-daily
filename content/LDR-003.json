@@ -1,0 +1,149 @@
+{
+  "id": "LDR-003",
+  "slug": "feedback-that-changes-behaviour",
+  "day": 3,
+  "discipline": "leadership",
+  "group": 1,
+  "format": "rich",
+  "title": "Feedback That Changes Behaviour",
+  "level": "foundation",
+  "tags": [
+    "communication",
+    "development",
+    "performance"
+  ],
+  "read_mins": 4,
+  "word_count": 769,
+  "definition": "Useful feedback tells someone exactly what they did, what effect it had, and arrives soon enough that they can still remember doing it.",
+  "thirty_sec": "Most feedback fails for reasons you can predict. It arrives months later in a review, when the person can no longer remember the moment. It describes who they are instead of what they did, so it lands as a judgement on their character. It gets wrapped so gently in praise that the message disappears. Or it describes how you felt without saying what caused the feeling, leaving the other person to guess. Feedback that changes anything names one specific thing that happened, says what it led to, and arrives while the memory is still fresh.",
+  "diagram": "timeline",
+  "diagram_caption": "The gap between the event and the feedback determines how much of it can be acted on.",
+  "real_example": "A widely observed pattern in annual performance reviews: a manager raises a concern about a presentation delivered eight months earlier. The employee cannot recall the presentation in detail, cannot reconstruct what they did, and experiences the comment as a judgement rather than information. The same observation, delivered the same afternoon, would have been specific, actionable and almost unremarkable. Nothing about the content changed. Only the delay did, and the delay converted information into criticism.",
+  "history": "Structured approaches to workplace feedback emerged alongside performance management systems in the mid-twentieth century. The influential shift came with research distinguishing feedback directed at the task from feedback directed at the self: the first improves performance, the second frequently harms it, because attention moves from the work to the ego. Work on growth and fixed mindsets by Carol Dweck reinforced the same distinction from a different direction, showing that praising effort and strategy produces different behaviour from praising ability.",
+  "why_matters": [
+    "Behaviour cannot change if the person does not know which behaviour is in question.",
+    "Delayed feedback is systematically less accurate, because memory of the event has degraded on both sides.",
+    "Feedback about identity triggers defence; feedback about actions invites adjustment.",
+    "The absence of feedback is itself a message, and it is usually read as approval."
+  ],
+  "signs": [
+    "Feedback that could apply to anyone: 'be more proactive', 'show more leadership'.",
+    "Comments about what someone is rather than what they did.",
+    "Praise, criticism, praise, delivered so smoothly the criticism is not registered.",
+    "First mention of a problem occurring in a formal review.",
+    "Feedback given about a person to others, but not to the person."
+  ],
+  "personal": "A colleague tells you that you need to communicate better. You agree, thank them, and have no idea what to do differently. Communicate better in which setting, with whom, doing what instead? The comment is accurate and useless. Compare: 'in Tuesday's meeting you answered the client's question about cost before they had finished asking it, and they stopped raising concerns after that.' You can act on the second today.",
+  "workplace": "A team member's work has been slipping for several months. Nobody says anything, because the right moment never arrives and the relationship is good. At the review it is raised formally, and the person is genuinely shocked, they had received no signal. The shock is justified. They were denied the information while it could still have been used, by colleagues who believed they were being kind. The kindness was for the person giving feedback, not the person receiving it.",
+  "risks": [
+    "Performance problems that become dismissals because nobody intervened early.",
+    "Legal and procedural exposure where formal action follows no documented informal feedback.",
+    "Capable people plateauing because nobody told them what was holding them back.",
+    "Resentment when an issue surfaces long after it could have been fixed."
+  ],
+  "actions": [
+    "Describe what you observed, not what you concluded. 'You interrupted twice' rather than 'you are dismissive'.",
+    "State the effect. The effect is the reason the behaviour matters and is usually the part that lands.",
+    "Deliver it within days, not months. Specificity decays quickly.",
+    "Separate feedback conversations from reward conversations. Combined, people hear only the reward.",
+    "Ask before advising. The person often knows what happened and why."
+  ],
+  "if_affected": [
+    "If you received vague feedback: ask for a specific example. You are entitled to it, and asking is not defensive.",
+    "If you received it late: ask to be told sooner next time, explicitly and without rancour.",
+    "If you reacted badly: return to it the following day. Acknowledging the reaction repairs more than the original misstep cost.",
+    "If you have been avoiding giving feedback: the cost of the conversation rises every week you delay."
+  ],
+  "misconception": "The 'feedback sandwich', praise, criticism, praise, is widely taught and poorly supported. Its predictable effect is that recipients learn to discount the praise as packaging and brace for the middle, which devalues genuine recognition. Being direct is not the same as being harsh. Clarity delivered with evident goodwill is almost always received better than careful indirection.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Psychological Safety",
+      "Feedback only flows upward where it is safe to deliver."
+    ],
+    [
+      "Delegation Is Not Abdication",
+      "Feedback is how delegated authority is calibrated over time."
+    ],
+    [
+      "Cognitive Load",
+      "Feedback delivered at the end of a long day exceeds the channel and is not retained."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "Which feedback is most likely to change behaviour?",
+      "a": [
+        "'You need to be more strategic'",
+        "'In Tuesday's meeting you answered before the client finished'",
+        "'Great work overall'",
+        "'Others have mentioned concerns'"
+      ],
+      "correct": 1,
+      "why": "It names an observable action at a specific moment. The others cannot be acted on."
+    },
+    {
+      "q": "Why is delayed feedback less effective?",
+      "a": [
+        "People forget it faster",
+        "Memory of the event has degraded, so it is heard as judgement rather than information",
+        "It is less polite",
+        "It takes longer to deliver"
+      ],
+      "correct": 1,
+      "why": "Without a recoverable memory of the event, there is nothing specific to adjust."
+    },
+    {
+      "q": "The main problem with the feedback sandwich is:",
+      "a": [
+        "It takes too long",
+        "Recipients learn to discount the praise as packaging",
+        "It is too direct",
+        "It only works with juniors"
+      ],
+      "correct": 1,
+      "why": "It devalues genuine recognition while making the criticism no easier to hear."
+    }
+  ],
+  "sources": [
+    [
+      "Carol S. Dweck, research on mindset, praise and performance",
+      ".",
+      "Research institution"
+    ],
+    [
+      "Fair Work Ombudsman, guidance on performance management in Australia",
+      "fairwork.gov.au",
+      "Government, regulatory context"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "eb27b835690f071b",
+  "reader_title": "How to give feedback that actually changes what people do",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

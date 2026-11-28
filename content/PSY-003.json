@@ -1,0 +1,149 @@
+{
+  "id": "PSY-003",
+  "slug": "habits-cue-routine-reward",
+  "day": 3,
+  "discipline": "psychology",
+  "group": 3,
+  "format": "rich",
+  "title": "Habits: Cue, Routine, Reward",
+  "level": "foundation",
+  "tags": [
+    "behaviour",
+    "change",
+    "learning"
+  ],
+  "read_mins": 4,
+  "word_count": 736,
+  "definition": "A habit is something you do automatically when a familiar trigger shows up. You barely decide to do it, and it sticks because something rewarding followed it last time.",
+  "thirty_sec": "Habits run on a loop. Something in your surroundings sets it off, maybe a time of day, a place, a feeling, or whatever you just finished doing. The behaviour follows with little or no thinking. Something rewarding happens, and the link gets stronger. Here is why that matters. Willpower is the wrong tool, because willpower works on decisions, and a habit is exactly the thing that has stopped being a decision. If you want to change one, change what sets it off or what you get from it, rather than arguing with yourself every time it fires.",
+  "diagram": "loop",
+  "diagram_caption": "The habit loop. Intervention at the cue is substantially easier than intervention at the routine.",
+  "real_example": "A commonly reported experience when relocating: long-standing habits break spontaneously, without effort or intention. The behaviour did not weaken; its cues disappeared. The kitchen, the route, the time of day, the sequence of preceding actions, all changed at once. This is why advice to pair habit change with an environmental change is more effective than advice to try harder, and why habits re-establish themselves when the old environment returns.",
+  "history": "The neurological basis of habit formation was established substantially through research at MIT in the 1990s showing that as a behaviour becomes habitual, activity shifts from brain regions associated with deliberation toward the basal ganglia, associated with automatic sequences. The cue-routine-reward framing was popularised for general audiences by Charles Duhigg, and extended by James Clear's emphasis on reducing friction and designing environments rather than relying on motivation.",
+  "why_matters": [
+    "A large share of daily behaviour is habitual, so small changes compound substantially over time.",
+    "Habits persist when motivation does not, which makes them more reliable than intention.",
+    "They free working memory. An automatic behaviour costs almost no attention.",
+    "They explain why advice to 'try harder' reliably fails: the behaviour is not being decided."
+  ],
+  "signs": [
+    "You perform the behaviour without recalling having decided to.",
+    "It occurs at consistent times, places or after consistent preceding actions.",
+    "You notice only after completing it.",
+    "It reappears under stress or fatigue, when deliberate control is weakest.",
+    "It breaks spontaneously when your routine or location changes."
+  ],
+  "personal": "You decide to read more. You intend to read in the evening. Most evenings it does not happen, because the cue in that moment, sitting down, reaching for the nearest device, already triggers a different, faster-rewarding routine. Placing the book on the chair and the phone in another room changes the behaviour with no additional willpower, because it alters which routine the cue makes easiest.",
+  "workplace": "An organisation introduces a new process. Training is delivered and understood. Within weeks people revert, not through resistance but because the old cues remain: the same system opens first, the same email arrives, the same colleague asks in the same way. Successful process change almost always involves changing what triggers the behaviour, not only explaining the new behaviour.",
+  "risks": [
+    "Attributing habitual failure to character, which is demoralising and inaccurate.",
+    "Change programmes that teach new behaviour while leaving every old cue in place.",
+    "Compounding harm from small automatic behaviours that are individually trivial.",
+    "Relapse during stress, mistaken for lack of commitment."
+  ],
+  "actions": [
+    "Identify the cue precisely. Note time, place, preceding action, emotional state and who was present.",
+    "Change the environment before changing the intention. Move the object, alter the route, reorder the sequence.",
+    "Add friction to behaviours you want less of, and remove it from those you want more of.",
+    "Attach a new habit to an existing stable cue rather than creating a new trigger.",
+    "Keep the reward. Substituting the routine while preserving the reward is more durable than removing both."
+  ],
+  "if_affected": [
+    "If a habit resists change: you are probably intervening at the routine. Move to the cue.",
+    "If you relapsed under stress: expect this. Deliberate control weakens first under load.",
+    "If a new habit will not hold: the cue is likely unstable. Anchor it to something that happens every day regardless.",
+    "If you are designing for others: assume no motivation and no attention, and design accordingly."
+  ],
+  "misconception": "The claim that a habit forms in twenty-one days has no sound basis. Research examining habit formation in everyday conditions found a wide range, commonly averaging around two months and varying enormously by behaviour and individual. The more useful finding is that missing a single day does not meaningfully impair formation, which matters because the belief that it does causes people to abandon the attempt entirely.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Cognitive Load",
+      "Habits are efficient precisely because they consume almost no working memory."
+    ],
+    [
+      "Why Security Awareness Training Usually Fails",
+      "Knowledge without a cue change does not alter behaviour."
+    ],
+    [
+      "Automation Bias",
+      "Habitual acceptance of a system's output, formed by repeated low-cost success."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "Why does willpower work poorly for changing habits?",
+      "a": [
+        "It is finite",
+        "Habits are not decisions, and willpower operates on decisions",
+        "People lack discipline",
+        "Habits are genetic"
+      ],
+      "correct": 1,
+      "why": "A habit is a behaviour that has stopped being deliberated. Willpower has nothing to act on."
+    },
+    {
+      "q": "Why do habits often break when you move house?",
+      "a": [
+        "The behaviour weakens",
+        "The cues disappear",
+        "Motivation increases",
+        "Routines become simpler"
+      ],
+      "correct": 1,
+      "why": "Place, time and preceding actions all change simultaneously, removing the triggers."
+    },
+    {
+      "q": "Is the twenty-one-day rule supported by evidence?",
+      "a": [
+        "Yes",
+        "No, the range is wide and commonly averages around two months",
+        "Only for simple habits",
+        "Only with daily repetition"
+      ],
+      "correct": 1,
+      "why": "Everyday-conditions research found wide variation. Missing one day does not meaningfully impair formation."
+    }
+  ],
+  "sources": [
+    [
+      "Ann M. Graybiel, MIT, research on the basal ganglia and habit formation",
+      "mit.edu",
+      "Research institution"
+    ],
+    [
+      "Phillippa Lally et al., University College London, habit formation in the real world",
+      "ucl.ac.uk",
+      "Primary research literature"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "26299789c48116d3",
+  "reader_title": "Why willpower fails and changing your kitchen works",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

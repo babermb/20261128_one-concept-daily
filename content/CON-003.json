@@ -1,0 +1,149 @@
+{
+  "id": "CON-003",
+  "slug": "the-hypothesis-driven-approach",
+  "day": 3,
+  "discipline": "consulting",
+  "group": 2,
+  "format": "rich",
+  "title": "The Hypothesis-Driven Approach",
+  "level": "intermediate",
+  "tags": [
+    "problem solving",
+    "analysis",
+    "efficiency"
+  ],
+  "read_mins": 4,
+  "word_count": 750,
+  "definition": "Working from a hypothesis means you start by saying what you think the answer probably is, then design the quickest test that could prove you wrong. The alternative is gathering information first and hoping an answer turns up.",
+  "thirty_sec": "There are two ways to tackle a hard question. You can collect everything that might matter and look for patterns. That feels thorough, and it is painfully slow, because there is no end to what might matter. Or you can say early and openly what you think the answer is, work out what evidence would prove you wrong, and go and get that. The second feels presumptuous. It is usually faster, more rigorous and easier for someone else to check, because at every point you know why you are looking at what you are looking at.",
+  "diagram": "paths",
+  "diagram_caption": "Boiling the ocean versus hypothesis-driven work: the same question, two very different paths.",
+  "real_example": "Asked why a division's margin has fallen, the data-first approach requests five years of financials across every product and region, and spends three weeks building a model. The hypothesis-driven approach states a candidate answer on day one, margin has fallen because discounting increased in one segment, identifies the three figures that would disprove it, and has an answer or a better hypothesis by day three. If the first hypothesis is wrong, that is not failure. Eliminating it quickly is the method working.",
+  "history": "The approach descends directly from the scientific method, where a hypothesis is valuable precisely because it is falsifiable. Karl Popper's argument that science advances by attempted refutation rather than accumulated confirmation is its philosophical core. Its adoption in management consulting is strongly associated with McKinsey and with Barbara Minto's Pyramid Principle, which applied the same logic to structuring communication: state the answer first, then support it.",
+  "why_matters": [
+    "It bounds the work. Without a hypothesis there is no principled reason to stop collecting data.",
+    "It makes analysis reviewable. A colleague can challenge a stated hypothesis; they cannot challenge an unfocused search.",
+    "It surfaces disagreement early, while changing direction is still cheap.",
+    "It prevents the common failure of a large, accurate analysis that answers no decision."
+  ],
+  "signs": [
+    "Nobody can state what the analysis is testing.",
+    "Data collection continues without a defined stopping point.",
+    "The question 'what would change our mind?' has no answer.",
+    "Findings are assembled at the end and a conclusion is fitted to them.",
+    "Work expands because every stakeholder adds something that might be relevant."
+  ],
+  "personal": "You are asked to work out why a process takes so long. You begin by mapping every step in detail. Two weeks later you have an excellent map and no conclusion. Had you started with 'I think the delay is concentrated in the approval step' you would have measured that step on day one, and either confirmed it or been pointed somewhere better within hours.",
+  "workplace": "A team is asked to investigate declining customer satisfaction. Without a hypothesis they commission a survey, analyse complaints, interview staff and review competitors. Four weeks later they present a comprehensive picture and no recommendation, because nothing in the work was designed to discriminate between causes. A hypothesis-driven team would have proposed two or three candidate causes in the first meeting and designed each analysis to eliminate one.",
+  "risks": [
+    "Expensive analysis that arrives after the decision has already been made.",
+    "Analysis paralysis, where more data consistently feels safer than a conclusion.",
+    "Confirmation bias, where the hypothesis is defended rather than tested, the method's own principal failure mode.",
+    "Scope expansion, because an unbounded question invites unbounded contribution."
+  ],
+  "actions": [
+    "State the hypothesis in one sentence, in writing, before analysis begins.",
+    "Ask what evidence would disprove it. If nothing could, it is not a hypothesis.",
+    "Design the cheapest test that could kill it, and run that first.",
+    "Set a decision point: by this date we confirm, revise or abandon.",
+    "Assign someone to argue against it explicitly, so that disconfirming evidence has an advocate."
+  ],
+  "if_affected": [
+    "If you have been collecting data without a hypothesis: stop and write one now, using what you already have.",
+    "If your hypothesis has survived everything: check whether you have genuinely tested it or only sought support.",
+    "If stakeholders keep adding scope: a stated hypothesis gives you a principled basis to decline.",
+    "If the hypothesis was wrong: present the elimination as a finding. It has value and it is honest."
+  ],
+  "misconception": "Starting with a hypothesis is not prejudging. A hypothesis held loosely and tested hard is the opposite of a conclusion defended. The genuine risk is confirmation bias, and the defence against it is procedural: write down in advance what would prove you wrong, and assign someone to look for it.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "The Problem Behind the Problem",
+      "A hypothesis about the wrong problem is tested efficiently and uselessly."
+    ],
+    [
+      "Confirmation Bias",
+      "The principal failure mode of this method, and the reason falsification must be designed in."
+    ],
+    [
+      "Second-Order Thinking",
+      "Good hypotheses frequently concern consequences rather than causes."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "What makes a statement a hypothesis rather than an opinion?",
+      "a": [
+        "It is written down",
+        "Evidence could disprove it",
+        "A senior person agrees",
+        "It is supported by data"
+      ],
+      "correct": 1,
+      "why": "Falsifiability is the defining property. If nothing could refute it, it cannot be tested."
+    },
+    {
+      "q": "Your hypothesis is disproved in week one. What has happened?",
+      "a": [
+        "The approach failed",
+        "The approach worked and saved several weeks",
+        "You should defend it",
+        "The question was wrong"
+      ],
+      "correct": 1,
+      "why": "Rapid elimination is the point. The alternative is discovering it in week six."
+    },
+    {
+      "q": "The principal risk of hypothesis-driven work is:",
+      "a": [
+        "It takes too long",
+        "Confirmation bias",
+        "It needs more data",
+        "It is hard to explain"
+      ],
+      "correct": 1,
+      "why": "Having stated an answer, people tend to seek support for it. Designing the falsification test in advance is the defence."
+    }
+  ],
+  "sources": [
+    [
+      "Barbara Minto, The Pyramid Principle",
+      ".",
+      "Professional methodology"
+    ],
+    [
+      "Karl Popper, The Logic of Scientific Discovery, on falsifiability",
+      ".",
+      "Primary research literature"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "048f32d9b10ac4c2",
+  "reader_title": "How to get to the answer in days instead of weeks",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

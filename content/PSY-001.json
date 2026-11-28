@@ -1,0 +1,154 @@
+{
+  "id": "PSY-001",
+  "slug": "cognitive-load",
+  "day": 1,
+  "discipline": "psychology",
+  "group": 3,
+  "format": "rich",
+  "title": "Cognitive Load",
+  "level": "foundation",
+  "tags": [
+    "learning",
+    "attention",
+    "design"
+  ],
+  "read_mins": 4,
+  "word_count": 812,
+  "definition": "Cognitive load is how much your brain is holding at one moment. You can only hold a few things at a time, and once you go past that, you stop taking anything in.",
+  "thirty_sec": "You can keep only a handful of things in mind at once. Not dozens. A handful. Everything you are trying to understand, every instruction you are following, every distraction you are pushing aside, all draws on that same small space. Once the total goes past what fits, you do not half understand. Understanding stops. What you usually feel is not confusion but frustration or tiredness. This is why a badly written instruction is harder than a genuinely difficult idea, why interruptions cost so much, and why the best thing any teacher, designer or writer can do is take out whatever is not needed.",
+  "diagram": "bars",
+  "diagram_caption": "Three kinds of load share one limited channel. Only one of them is doing useful work.",
+  "real_example": "Compare two sets of assembly instructions for the same furniture. The first describes each step in text and refers to a diagram on another page. The second places a picture of each step beside the words describing it. The task, the parts and the difficulty are identical. The second is consistently easier, because the first forces you to hold the text in working memory while you search for the matching diagram, a cost known as the split-attention effect that has nothing to do with the furniture.",
+  "history": "Cognitive load theory was developed by the Australian educational psychologist John Sweller at the University of New South Wales from the late 1980s, building on earlier work on the limits of short-term memory, most famously George Miller's 1956 paper proposing that people can hold roughly seven items, plus or minus two, with later work suggesting the practical figure is smaller. Sweller's contribution was to connect those limits to instructional design, producing testable predictions about why some teaching materials work and others, covering identical content, do not.",
+  "why_matters": [
+    "It separates difficulty that is inherent to the material from difficulty you have accidentally added.",
+    "It explains why expertise changes what good instruction looks like, guidance that helps a novice can impede an expert.",
+    "It makes interruption cost visible: re-establishing context after a break reloads working memory from the start.",
+    "It applies far beyond teaching, to interfaces, forms, documents, dashboards and error messages."
+  ],
+  "signs": [
+    "Re-reading the same sentence several times without retaining it.",
+    "Understanding each step but losing the overall thread.",
+    "Fatigue that arrives faster than the difficulty of the task would explain.",
+    "Needing to hold a number, name or instruction in mind while hunting for something else.",
+    "Abandoning a form or process partway through."
+  ],
+  "personal": "You are following a recipe that lists all the ingredients at the top and the method below. Halfway through the method it refers to 'the reserved liquid', which was mentioned in step two. You scroll back, lose your place, and the pan catches. The recipe is not difficult. Its structure requires you to carry information forward through several unrelated steps, and working memory discards it while you are occupied.",
+  "workplace": "A new analyst is given a procedure document, three systems to cross-reference, a spreadsheet template and a deadline. They perform poorly and are judged to lack attention to detail. In fact they are holding the procedure, the system states and the template structure in working memory simultaneously, while suppressing the anxiety of being new. Reducing the task to one system at a time, with the procedure visible beside the work rather than in another document, usually resolves the performance problem without any change in the person.",
+  "risks": [
+    "Misreading overload as low ability, with consequences for the person's career.",
+    "Training that is delivered, assessed and forgotten, because it exceeded capacity during delivery.",
+    "Safety-critical errors in environments that are information-dense under time pressure.",
+    "Abandonment of forms, applications and processes at the point of highest load."
+  ],
+  "actions": [
+    "Put related information in the same place at the same time. Do not make people hold one thing while finding another.",
+    "Remove anything decorative that competes for attention with anything load-bearing.",
+    "Break a long sequence into steps with a visible position indicator.",
+    "Give novices worked examples before problems; give experts problems directly.",
+    "Write the instruction beside the thing it refers to, not in a separate document."
+  ],
+  "if_affected": [
+    "Externalise. Write down what you are holding in mind so that working memory does not have to.",
+    "Reduce to one task. Switching costs are paid in the same limited channel.",
+    "Take the break. Load does not clear through persistence.",
+    "If you are designing the material: assume overload is a design fault before assuming it is an audience fault."
+  ],
+  "misconception": "Not all cognitive load is bad. Load that is doing the work of learning, germane load, is the point of the exercise. Intrinsic load belongs to the material itself and cannot be removed without removing the content. What should be eliminated is extraneous load: effort imposed by presentation, structure and distraction rather than by the idea. 'Make it easier' does not mean 'make it shallower'.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Why Security Awareness Training Usually Fails",
+      "Training delivered at the end of a working day, in volume, exceeds the channel."
+    ],
+    [
+      "Automation Bias",
+      "Under load, people accept the machine's answer rather than evaluate it."
+    ],
+    [
+      "Second-Order Thinking",
+      "Requires holding several consequences in mind at once, which is why it is rare under pressure."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "A learner understands each step but cannot follow the overall argument. What does this most suggest?",
+      "a": [
+        "Low ability",
+        "Working memory is at capacity",
+        "Poor motivation",
+        "The content is too easy"
+      ],
+      "correct": 1,
+      "why": "Holding the thread while processing each step is an additional load. The steps are fine; the channel is full."
+    },
+    {
+      "q": "Which type of load should be designed out?",
+      "a": [
+        "Intrinsic",
+        "Germane",
+        "Extraneous",
+        "All of them"
+      ],
+      "correct": 2,
+      "why": "Extraneous load comes from presentation, not content. Intrinsic is the material; germane is the learning itself."
+    },
+    {
+      "q": "Why do worked examples help novices but can hinder experts?",
+      "a": [
+        "Experts read faster",
+        "Experts already hold the schema, so the example adds load without adding information",
+        "Novices prefer examples",
+        "Experts dislike instruction"
+      ],
+      "correct": 1,
+      "why": "Known as the expertise reversal effect: the same guidance that supports a novice becomes redundant processing for an expert."
+    }
+  ],
+  "sources": [
+    [
+      "John Sweller, UNSW Sydney, cognitive load theory",
+      "unsw.edu.au",
+      "Research institution, primary author of the theory"
+    ],
+    [
+      "George A. Miller (1956), 'The Magical Number Seven, Plus or Minus Two'",
+      ".",
+      "Primary research literature"
+    ],
+    [
+      "Centre for Education Statistics and Evaluation, NSW Department of Education, cognitive load theory in practice",
+      "education.nsw.gov.au",
+      "Government, applied guidance"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "e9f64d6667f28fa3",
+  "reader_title": "Why clever people switch off when you give them too much at once",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

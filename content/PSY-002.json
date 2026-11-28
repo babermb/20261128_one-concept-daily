@@ -1,0 +1,149 @@
+{
+  "id": "PSY-002",
+  "slug": "confirmation-bias",
+  "day": 2,
+  "discipline": "psychology",
+  "group": 3,
+  "format": "rich",
+  "title": "Confirmation Bias",
+  "level": "foundation",
+  "tags": [
+    "bias",
+    "reasoning",
+    "decision making"
+  ],
+  "read_mins": 4,
+  "word_count": 726,
+  "definition": "Confirmation bias is the habit of looking for, noticing and remembering whatever backs up what you already think, while paying far less attention to anything that argues against it.",
+  "thirty_sec": "It is not that we refuse to look at evidence that disagrees with us. It is that we never quite get there. We search using words that assume our answer. We read the article that agrees with us closely and skim the one that does not. We hold the opposing study to a higher standard, finding real flaws we would never have gone looking for if it had agreed with us. Every step feels like ordinary careful thinking. What comes out is a conclusion that feels well researched but was mostly decided before the research started.",
+  "diagram": "filter",
+  "diagram_caption": "The same evidence, filtered at four stages: search, attention, interpretation and recall.",
+  "real_example": "A frequently replicated experimental pattern: participants who hold opposing views on a contested issue are shown the same mixed body of evidence. Both groups report that the evidence strengthened their original position. They are not lying. Each group examined the studies supporting the other side more critically, found genuine methodological weaknesses, and discounted them, while reading the supportive studies without that scrutiny. The asymmetry in rigour, not the evidence, produced the divergence.",
+  "history": "The term was popularised by the English psychologist Peter Wason, whose selection task in the 1960s demonstrated that people systematically test rules by seeking confirming instances rather than the disconfirming ones that would actually be informative. The underlying observation is far older, Francis Bacon described the same tendency in 1620, but Wason gave it an experimental form that could be measured and replicated.",
+  "why_matters": [
+    "It operates during research, so it produces conclusions that feel evidence-based.",
+    "It is not corrected by intelligence or expertise; expertise supplies better reasons for the conclusion already held.",
+    "It compounds in groups, where shared assumptions go unchallenged and feel like consensus.",
+    "It interacts with recommendation algorithms, which supply confirming material automatically."
+  ],
+  "signs": [
+    "Your search terms contain your conclusion.",
+    "You can state the strongest argument for your position but not against it.",
+    "Disconfirming sources are dismissed on grounds you have not applied to supporting ones.",
+    "Everyone you consulted agreed with you.",
+    "You cannot recall the last time evidence changed your mind about anything significant."
+  ],
+  "personal": "You are considering a purchase and search for reviews. You type the product name with the word 'review', click the first few results, and find them broadly positive. You feel you have done your research. In fact you searched in a way that surfaces promotional content, read the favourable results more carefully, and attributed the critical ones to unusual circumstances. Searching the product name with the word 'problems' would have taken the same two minutes and produced a different picture.",
+  "workplace": "A team has committed publicly to a technology choice. Subsequent evidence is interpreted through that commitment: successes are attributed to the technology, failures to implementation or user error. No individual judgement is unreasonable. The accumulated effect is that the decision becomes unreviewable, and the review that eventually occurs is triggered by failure rather than by evidence.",
+  "risks": [
+    "Confident decisions built on evidence that was systematically filtered.",
+    "Strategic errors that were foreseeable from information the organisation already held.",
+    "Risk assessments that under-weight the scenario nobody wanted to consider.",
+    "Recruitment and performance judgements shaped by an early impression."
+  ],
+  "actions": [
+    "Search for the opposite. If you searched 'why X works', also search 'why X fails'.",
+    "Write down in advance what evidence would change your mind. If nothing would, you are not reasoning.",
+    "Apply the same standard to both sides. Ask whether you would accept this methodology if it disagreed with you.",
+    "Assign someone to argue the opposing case, formally, so dissent is a role rather than an act of courage.",
+    "Seek out the most credible opponent of your view, not the weakest."
+  ],
+  "if_affected": [
+    "Notice the irritation. Resistance to contrary evidence is felt before it is reasoned.",
+    "Separate the conclusion from your identity. The difficulty is usually about being wrong, not about the evidence.",
+    "Ask what the strongest version of the opposing argument is, and state it in your own words.",
+    "Deliberately consult someone who disagrees, and let them finish."
+  ],
+  "misconception": "Confirmation bias is not stubbornness and not dishonesty. It operates during information gathering and interpretation, largely outside awareness, which is why the person affected experiences themselves as being unusually thorough. It cannot be defeated by resolving to be open-minded; it is reduced only by procedures that force disconfirming evidence into view.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "The Hypothesis-Driven Approach",
+      "Why the falsification test must be designed before the analysis starts."
+    ],
+    [
+      "Second-Order Thinking",
+      "Requires considering consequences you would rather not find."
+    ],
+    [
+      "Base Rates: The Outside View",
+      "A structural correction for conclusions that feel well-supported."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "Two groups see identical mixed evidence on a contested issue. What usually happens?",
+      "a": [
+        "Both moderate",
+        "Both become more confident in their original view",
+        "They converge",
+        "They reject the evidence"
+      ],
+      "correct": 1,
+      "why": "Each scrutinises opposing evidence harder. The asymmetry in rigour, not the evidence, drives them apart."
+    },
+    {
+      "q": "Which best reduces confirmation bias?",
+      "a": [
+        "Being aware of it",
+        "Writing down in advance what would change your mind",
+        "Gathering more data",
+        "Consulting more people"
+      ],
+      "correct": 1,
+      "why": "Awareness alone is a weak defence. A pre-committed falsification criterion is procedural and works."
+    },
+    {
+      "q": "Does expertise protect against confirmation bias?",
+      "a": [
+        "Yes, substantially",
+        "No, it supplies better reasons for the existing conclusion",
+        "Only in technical fields",
+        "Only with training"
+      ],
+      "correct": 1,
+      "why": "Greater knowledge enables more sophisticated justification of a conclusion already reached."
+    }
+  ],
+  "sources": [
+    [
+      "Peter C. Wason, selection task research on hypothesis testing",
+      ".",
+      "Primary research literature"
+    ],
+    [
+      "Daniel Kahneman, Thinking, Fast and Slow",
+      ".",
+      "Professional research"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "84881cd63f8f5c57",
+  "reader_title": "Why your research keeps agreeing with you",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

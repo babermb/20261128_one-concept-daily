@@ -1,0 +1,149 @@
+{
+  "id": "LDR-002",
+  "slug": "delegation-is-not-abdication",
+  "day": 2,
+  "discipline": "leadership",
+  "group": 1,
+  "format": "rich",
+  "title": "Delegation Is Not Abdication",
+  "level": "foundation",
+  "tags": [
+    "management",
+    "trust",
+    "capability"
+  ],
+  "read_mins": 4,
+  "word_count": 793,
+  "definition": "Delegation means giving someone else responsibility for getting something done, while you stay answerable for the result. Abdication means handing over the work and walking away from what happens next.",
+  "thirty_sec": "Most managers who think they are bad at delegating are making one of two mistakes. Either they hand over the task but keep making every decision about it, which wears out both people and is really just supervision. Or they hand it over completely and only reappear when something goes wrong, which feels to the other person like being set up to fail. Good delegation sits between the two. You give away the decision, you say clearly where the limits are, and you stay answerable for how it turns out.",
+  "diagram": "levels",
+  "diagram_caption": "Four levels of delegation, from instruction to full ownership. Each is appropriate at a different stage of capability.",
+  "real_example": "A common failure pattern in professional services: a partner delegates a client deliverable to a senior analyst, then reviews every draft, rewrites sections personally, and ultimately presents it themselves. The analyst has learned nothing except that their work will be rewritten. The partner has absorbed the work anyway, at a higher charge-out rate, and will conclude that delegation does not work here. The delegation failed at the boundary-setting stage, not at the execution stage.",
+  "history": "The modern management literature on delegation grows out of mid-twentieth century work on span of control and the limits of hierarchical coordination. The distinction between responsibility, which can be distributed, and accountability, which cannot, is formalised in most professional governance frameworks, including those used in project management and corporate governance. The underlying idea is considerably older: command structures in military doctrine have long distinguished between delegating the execution of an intent and surrendering responsibility for achieving it.",
+  "why_matters": [
+    "A manager who cannot delegate becomes the limit on the team's capacity, permanently.",
+    "People develop by making decisions, not by executing someone else's decisions well.",
+    "Retention is strongly associated with autonomy. Capable people leave roles where they are not trusted to decide.",
+    "Decisions made closer to the information are usually better decisions."
+  ],
+  "signs": [
+    "You are the bottleneck on work you formally assigned to someone else.",
+    "Drafts return to you repeatedly for approval of minor choices.",
+    "You find yourself rewriting rather than commenting.",
+    "The person says 'let me check with you first' about matters they could decide.",
+    "You take work home that someone else was supposed to own."
+  ],
+  "personal": "You ask a colleague to prepare an analysis. You do not say what decision it supports, what good looks like, or what they may decide without asking. They produce something careful and wrong-shaped. You fix it yourself, conclude they are not ready, and delegate less next time. From their side, they were given a task with no visible target and then quietly judged against one. Neither of you is acting unreasonably, and the relationship is now worse.",
+  "workplace": "A programme director assigns a workstream to a manager with a one-line brief and a deadline. Three weeks later the workstream is heading somewhere the director did not intend. The director intervenes heavily, the manager's authority with their own team is undermined, and the recovery costs more than doing it personally would have. The missing element was never capability. It was an explicit statement of the boundaries within which the manager could decide without returning.",
+  "risks": [
+    "Burnout of the manager, who has retained the work and the oversight.",
+    "Stalled development of capable people, who stop being offered stretch.",
+    "Key-person dependency, where one individual holds the knowledge the organisation needs.",
+    "Poor decisions made far from the information because authority sits too high."
+  ],
+  "actions": [
+    "State the outcome, not the method. If you specify the method you have delegated a task, not a decision.",
+    "Name the boundaries explicitly: what they may decide alone, what requires consultation, what must come back to you.",
+    "Say what the work is for. Purpose lets a person make good judgement calls you did not anticipate.",
+    "Agree checkpoints in advance, so that contact is scheduled rather than anxious.",
+    "Let reversible decisions stand even when you would have chosen differently. This is where trust is actually built."
+  ],
+  "if_affected": [
+    "If you are over-delegating: reinstate checkpoints before reinstating control. Frequency, not authority, is usually the missing element.",
+    "If you are under-delegating: pick one piece of work and deliberately accept a result that is good rather than identical to yours.",
+    "If you are on the receiving end and unclear: ask directly what you may decide without checking. Most managers have never been asked and will answer.",
+    "If your work is routinely rewritten: ask to see the standard before you start, not after."
+  ],
+  "misconception": "Delegating does not mean the outcome no longer matters to you, and it does not mean you may never intervene. Accountability stays with you throughout; that is precisely what distinguishes it from abdication. The skill is choosing when to intervene, rarely, visibly, and for reasons you can explain, rather than continuously and invisibly.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Psychological Safety",
+      "People only exercise delegated authority where it is safe to be wrong."
+    ],
+    [
+      "Least Privilege",
+      "The same principle in a different domain: authority granted deliberately, not by default."
+    ],
+    [
+      "Second-Order Thinking",
+      "What happens to a team over two years when nobody is allowed to decide."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "What distinguishes delegation from abdication?",
+      "a": [
+        "The seniority of the person",
+        "Accountability is retained",
+        "The size of the task",
+        "Whether it is written down"
+      ],
+      "correct": 1,
+      "why": "Responsibility transfers. Accountability does not. Abdication transfers both and then disappears."
+    },
+    {
+      "q": "A manager rewrites every draft their team produces. What is the most likely cause?",
+      "a": [
+        "The team lacks ability",
+        "The standard was never made explicit before work began",
+        "The task is too complex",
+        "The deadline is too short"
+      ],
+      "correct": 1,
+      "why": "People cannot hit a target they have not seen. Rewriting after the fact teaches nothing about the standard."
+    },
+    {
+      "q": "The most important thing to state when delegating is:",
+      "a": [
+        "The deadline",
+        "The method",
+        "What they may decide without asking",
+        "The reporting format"
+      ],
+      "correct": 2,
+      "why": "Ambiguity about authority is the commonest failure. Everything else can be corrected; this one stalls the work."
+    }
+  ],
+  "sources": [
+    [
+      "Australian Institute of Company Directors, guidance on delegation and accountability",
+      "aicd.com.au",
+      "Industry body"
+    ],
+    [
+      "Harvard Business Review, management research on delegation and span of control",
+      "hbr.org",
+      "Professional research"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "76114684c8ca8045",
+  "reader_title": "How to hand over work without losing control of it",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}

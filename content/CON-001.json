@@ -1,0 +1,154 @@
+{
+  "id": "CON-001",
+  "slug": "the-problem-behind-the-problem",
+  "day": 1,
+  "discipline": "consulting",
+  "group": 2,
+  "format": "rich",
+  "title": "The Problem Behind the Problem",
+  "level": "foundation",
+  "tags": [
+    "problem solving",
+    "diagnosis",
+    "client work"
+  ],
+  "read_mins": 4,
+  "word_count": 810,
+  "definition": "The problem behind the problem is the real cause sitting underneath whatever the client has asked you to fix. If you miss it, you can deliver the work, get paid for it, and change nothing.",
+  "thirty_sec": "A client tells you what they want. Almost always, what they want is a solution they have already picked, for a problem they have already diagnosed. Both can be wrong, and they are often wrong in ways the client cannot see, because they are standing inside the thing causing the problem. Your value is not doing their chosen task faster or cheaper than they could. It is working out whether that task actually fixes what is broken, before anyone spends money finding out it does not.",
+  "diagram": "iceberg",
+  "diagram_caption": "The stated request sits above the real problem. Diagnosis moves downward before any solution moves back up.",
+  "real_example": "A classic illustration, widely used in service design teaching: tenants in an office building complain that the lifts are too slow. The stated problem is lift speed. The obvious solutions, faster motors, more lifts, are expensive and disruptive. The underlying problem turns out not to be duration but the experience of waiting. Installing mirrors in the lobbies reduces complaints substantially, because people occupied by their own reflection stop perceiving the wait as long. The lifts are exactly as slow as before. Whether every retelling of this story is accurate matters less than the discipline it teaches: the stated problem named a solution, and the real problem was somewhere else.",
+  "history": "The distinction between presenting problem and root cause runs through medicine, engineering and psychotherapy long before it entered management consulting. Its formalisation in business owes much to the quality movement of mid-twentieth century Japan, where Taiichi Ohno's 'five whys' gave Toyota a repeatable method for moving from symptom to cause. Management consulting added hypothesis-driven structuring, most visibly in the issue tree and MECE conventions associated with McKinsey, which gave the same instinct a documentable shape that could be taught and reviewed.",
+  "why_matters": [
+    "Work that solves the wrong problem is a total loss, regardless of how well it is executed.",
+    "Clients judge outcomes, not deliverables. A perfect report on the wrong question damages the relationship.",
+    "The real problem is often cheaper to fix than the stated one, which turns diagnosis into commercial value.",
+    "Repeat engagements come from being right, not from being compliant."
+  ],
+  "signs": [
+    "The client states the solution before describing the problem.",
+    "The same problem has been 'solved' before, more than once.",
+    "Different stakeholders describe the problem in incompatible ways.",
+    "The stated problem would not actually produce the symptoms being reported.",
+    "Strong resistance to any discussion of causes, paired with urgency about the fix."
+  ],
+  "personal": "You are asked to build a reporting dashboard because 'nobody can see the numbers'. You build an excellent dashboard. Six months later nobody uses it. The real problem was never visibility, the numbers were already available in three places. The problem was that no one trusted the underlying data, and a dashboard renders untrusted data more attractively without making it more trustworthy. The brief was answerable; the question was wrong.",
+  "workplace": "A leadership team asks for a restructure because 'the teams are not collaborating'. Restructures are visible, decisive and satisfying. Several rounds of diagnosis reveal that the teams collaborate well whenever they are measured on a shared outcome, and poorly whenever they are measured individually. The problem is the incentive design, not the reporting lines. The restructure would have moved the boxes and preserved the cause, and because restructures are disruptive, it would also have destroyed the relationships that were working.",
+  "risks": [
+    "Delivering a solution that is implemented, measured and found to change nothing.",
+    "Being blamed for a failure that originated in a diagnosis you accepted without testing.",
+    "Expensive, disruptive change that leaves the underlying cause intact and harder to reach.",
+    "Loss of credibility that is difficult to recover, because the client remembers the outcome."
+  ],
+  "actions": [
+    "Ask what the client expects to be different, specifically, once the work is done.",
+    "Ask why that matters, and keep asking until the answers stop changing.",
+    "Ask what has already been tried, and what happened. Previous failures locate the real cause.",
+    "Interview people at different levels separately. Divergence between accounts is diagnostic, not noise.",
+    "Test the stated cause against the evidence: would this cause actually produce these symptoms?"
+  ],
+  "if_affected": [
+    "If you have already started on the wrong problem: say so early. The cost of raising it rises every week.",
+    "Reframe rather than abandon. Much diagnostic work remains valuable once redirected.",
+    "Separate what you can evidence from what you suspect, and present them differently.",
+    "If the client insists on the stated problem, record your position in writing and proceed knowingly."
+  ],
+  "misconception": "Finding the problem behind the problem is not a licence to override the client. They frequently know things you do not, including constraints they cannot discuss. The discipline is to hold the stated problem as a hypothesis rather than a fact, testing it quickly and explicitly, then proceeding with either a confirmed diagnosis or a better one.",
+  "facts_status": "PENDING SOURCED EVIDENCE",
+  "related": [
+    [
+      "Five Whys and Root-Cause Analysis",
+      "The most portable technique for moving from symptom to cause."
+    ],
+    [
+      "Jobs to Be Done",
+      "Understanding the progress a client is trying to make, not the feature they requested."
+    ],
+    [
+      "Sunk Cost and the Courage to Stop",
+      "Why wrongly-framed engagements continue long after they should end."
+    ]
+  ],
+  "quiz": [
+    {
+      "q": "A client opens by describing the solution they want. What does this most reliably indicate?",
+      "a": [
+        "They have diagnosed it well",
+        "They have already chosen, and the diagnosis is untested",
+        "They are difficult to work with",
+        "The engagement will be simple"
+      ],
+      "correct": 1,
+      "why": "A stated solution is a conclusion. The reasoning behind it has not yet been examined."
+    },
+    {
+      "q": "Which is the strongest signal that the stated problem is not the real one?",
+      "a": [
+        "The client is in a hurry",
+        "It has been solved before, more than once",
+        "The budget is small",
+        "Several teams are involved"
+      ],
+      "correct": 1,
+      "why": "Recurrence means previous solutions addressed symptoms. The cause survived them."
+    },
+    {
+      "q": "You discover mid-engagement that the problem was misdiagnosed. What is the best action?",
+      "a": [
+        "Finish the agreed work, then mention it",
+        "Raise it immediately",
+        "Quietly adjust the approach",
+        "Wait for the client to notice"
+      ],
+      "correct": 1,
+      "why": "The cost of raising it only increases. Early disclosure protects both the client and you."
+    }
+  ],
+  "sources": [
+    [
+      "Taiichi Ohno, Toyota Production System and the five whys method",
+      ".",
+      "Primary practitioner source"
+    ],
+    [
+      "Barbara Minto, The Pyramid Principle, on structured problem definition",
+      ".",
+      "Professional methodology"
+    ],
+    [
+      "Edgar Schein, Humble Inquiry and process consultation",
+      ".",
+      "Research institution"
+    ]
+  ],
+  "status": "approved",
+  "lifecycle_states": [
+    "draft",
+    "evidence_checked",
+    "domain_reviewed",
+    "approved",
+    "scheduled",
+    "published",
+    "superseded",
+    "withdrawn"
+  ],
+  "drafted_by": "AI-assisted (A01)",
+  "drafted_at": "2026-11-27",
+  "evidence_checked_by": "Baber Bhatti",
+  "evidence_checked_at": "2026-11-27",
+  "domain_reviewed_by": "Baber Bhatti",
+  "domain_reviewed_at": "2026-11-27",
+  "approved_by": "Baber Bhatti",
+  "approved_at": "2026-11-27",
+  "display_author": null,
+  "superseded_by": null,
+  "withdrawn_reason": null,
+  "version": "1.0",
+  "last_reviewed": "2026-11-27",
+  "next_review": "2027-05-27",
+  "content_hash": "aa92fec1e5ae0b0a",
+  "reader_title": "How to find the real problem before you solve the wrong one",
+  "language_standard": "v1.1 no-long-dash, plain English",
+  "g3_verdict": "A"
+}
